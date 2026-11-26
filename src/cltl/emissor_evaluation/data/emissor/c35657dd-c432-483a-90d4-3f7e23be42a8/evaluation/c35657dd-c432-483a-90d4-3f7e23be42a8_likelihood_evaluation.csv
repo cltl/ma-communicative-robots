@@ -1,0 +1,5 @@
+Scenario;Turn;Speaker;Response;llh;model_turn;max_llh
+c35657dd-c432-483a-90d4-3f7e23be42a8;ef9723ce-bc87-41b4-9ed7-c0a3d2715cf9;LEOLANI;How's it going? Do you want to talk to me?;0.6817020297050476;is it ? do you want to talk to ? ;0.9653411448001862
+c35657dd-c432-483a-90d4-3f7e23be42a8;119aa5c4-022c-4877-ba62-dbe108cfb2d9;SPEAKER;yes;0.0;' ;0.9424078464508057
+c35657dd-c432-483a-90d4-3f7e23be42a8;ec995e0f-29ba-4b2e-bcac-fba49c489ac3;SPEAKER;Hello, I am testing the server.;0.3735145628452301;, i am calling the . ;0.700094905992349
+c35657dd-c432-483a-90d4-3f7e23be42a8;2b791c4f-042b-4cef-8a91-a5ddc7b0363e;SPEAKER;I feel a bit tired today.;0.377733272810777;i am a little better . ;0.7570058057705561

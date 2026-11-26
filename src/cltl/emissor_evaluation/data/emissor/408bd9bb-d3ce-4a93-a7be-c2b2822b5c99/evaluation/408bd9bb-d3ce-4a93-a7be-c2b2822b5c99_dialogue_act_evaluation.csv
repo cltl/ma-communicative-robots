@@ -1,0 +1,4 @@
+Scenario;Turn;Speaker;Response;dialogue_act;da_confidence;da_score
+408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;b16a282a-0aa2-47ce-a9a6-8d8a868eb75f;LEOLANI;Nice to see you! Do you want to talk to me?;command;0.9103547930717468;0
+408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;be1338c8-c69d-4385-a1be-dc903298da22;SPEAKER;yes;pos_answer;0.5825639963150024;4
+408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;94b230ad-31a1-4f57-a3a5-a9d1379bc7e0;LEOLANI;You seem quite sure.;back-channeling;0.3720434904098511;1

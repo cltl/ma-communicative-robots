@@ -1,0 +1,55 @@
+{
+  "signals": {
+    "image": "./image.json",
+    "text": "./text.json",
+    "audio": "./audio.json"
+  },
+  "@context": {
+    "Scenario": "https://emissor.org#Scenario",
+    "id": "@id",
+    "context": "https://emissor.org#context",
+    "signals": "https://emissor.org#signals",
+    "ruler": "https://emissor.org#ruler"
+  },
+  "id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+  "context": {
+    "location_id": "5712918b-297d-4810-81f9-de7a182c9089",
+    "objects": [],
+    "persons": [],
+    "speaker": {
+      "name": "Human",
+      "uri": "http://cltl.nl/leolani/world/human_speaker"
+    },
+    "location": "{'ip': '92.108.87.43', 'hostname': '92-108-87-43.cable.dynamic.v4.ziggo.nl', 'city': 'Weesp', 'region': 'North Holland', 'country': 'NL', 'loc': '52.3075,5.0417', 'org': 'AS33915 Vodafone Libertel B.V.', 'postal': '1381', 'timezone': 'Europe/Amsterdam', 'readme': 'https://ipinfo.io/missingauth'}",
+    "@context": {
+      "ScenarioContext": "https://emissor.org#ScenarioContext",
+      "id": "@id",
+      "agent": "https://emissor.org#agent"
+    },
+    "agent": {
+      "name": "Leolani",
+      "uri": "http://cltl.nl/leolani/world/leolani"
+    },
+    "@type": "ScenarioContext",
+    "tenant": "tenant-piek",
+    "_py_type": "cltl.combot.event.emissor-LeolaniContext"
+  },
+  "@type": "Scenario",
+  "ruler": {
+    "start": 1795702244336,
+    "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+    "@context": {
+      "TemporalRuler": "https://emissor.org#TemporalRuler",
+      "id": "@id",
+      "start": "https://emissor.org#start",
+      "end": "https://emissor.org#end",
+      "container_id": {
+        "@id": "https://emissor.org#container_id",
+        "@type": "@id"
+      }
+    },
+    "end": 1795702312647,
+    "@type": "TemporalRuler",
+    "_py_type": "emissor.representation.container-TemporalRuler"
+  }
+}

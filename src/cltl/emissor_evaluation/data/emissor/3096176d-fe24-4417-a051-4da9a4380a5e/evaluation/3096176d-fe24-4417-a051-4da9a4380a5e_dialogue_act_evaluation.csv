@@ -1,0 +1,12 @@
+Scenario;Turn;Speaker;Response;dialogue_act;da_confidence;da_score
+3096176d-fe24-4417-a051-4da9a4380a5e;8de89fb4-5194-4719-9e0e-062edbd254c0;LEOLANI;Yo Do you want to talk to me?;command;0.7722042798995972;0
+3096176d-fe24-4417-a051-4da9a4380a5e;188c3ea1-78c6-4a5a-944c-7daddf793ac9;LEOLANI;You're welcome! Is there anything else you need help with?;command;0.38565847277641296;0
+3096176d-fe24-4417-a051-4da9a4380a5e;d68d0ed2-dbd2-4a46-9c22-df2c3d2693b1;LEOLANI;No problem at all! Let me know if you need any help with anything else.;command;0.3848387897014618;0
+3096176d-fe24-4417-a051-4da9a4380a5e;43e6b3a1-416b-4bd8-abd5-eb45dc0297fe;SPEAKER;yes;pos_answer;0.7952116131782532;4
+3096176d-fe24-4417-a051-4da9a4380a5e;83eeae08-8645-4ed9-93c1-eb44ef22b732;LEOLANI;Sure thing! What do you need help with?;command;0.5248227119445801;0
+3096176d-fe24-4417-a051-4da9a4380a5e;b69bfba3-7d4c-4b77-b929-5f54e5c376ce;LEOLANI;Got it! Do you have a question or need assistance with something specific?;yes_no_question;0.4335990846157074;0
+3096176d-fe24-4417-a051-4da9a4380a5e;0f0dca11-79cc-46c0-9fe3-a83cd25bc51d;LEOLANI;You're welcome! Let me know if you need anything else.;command;0.6660480499267578;0
+3096176d-fe24-4417-a051-4da9a4380a5e;18712990-5028-478d-95c5-b6f9470ecec8;LEOLANI;No problem! How can I assist you further?;command;0.7679796814918518;0
+3096176d-fe24-4417-a051-4da9a4380a5e;67ee7d84-bd2a-489a-8033-9232a17dcb47;SPEAKER;what do you see?;open_question_factual;0.7288568019866943;3
+3096176d-fe24-4417-a051-4da9a4380a5e;a17f32fa-c6cf-43c7-9731-be57358fafb9;LEOLANI;This looks like a living room. A man with glasses and a beard is sitting in a chair in a room with musical instruments, a clock on the wall, and a keyboard. I see a man, a clock, a keyboard, a lamp, a guitar, a backpack, a fan, a picture frame, a chair and a bookshelf.;statement;0.7031521797180176;0
+3096176d-fe24-4417-a051-4da9a4380a5e;06daf7ab-420d-4d85-88a1-48402557c98d;LEOLANI;See you later;statement;0.6529388427734375;0

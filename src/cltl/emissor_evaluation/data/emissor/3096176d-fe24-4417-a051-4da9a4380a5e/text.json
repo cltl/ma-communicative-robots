@@ -1,0 +1,1791 @@
+[
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "586e1e0d-f18f-4951-95d7-11a18b1ee49c",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "8de89fb4-5194-4719-9e0e-062edbd254c0",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 29,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702244618,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "8de89fb4-5194-4719-9e0e-062edbd254c0",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702244618,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702244618,
+      "@type": "TemporalRuler"
+    },
+    "text": "Yo Do you want to talk to me?",
+    "seq": [
+      "Y",
+      "o",
+      " ",
+      "D",
+      "o",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "w",
+      "a",
+      "n",
+      "t",
+      " ",
+      "t",
+      "o",
+      " ",
+      "t",
+      "a",
+      "l",
+      "k",
+      " ",
+      "t",
+      "o",
+      " ",
+      "m",
+      "e",
+      "?"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "8de89fb4-5194-4719-9e0e-062edbd254c0",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 29,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "c95f1cec-93fd-4a81-93e9-5440a3def7fd",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "188c3ea1-78c6-4a5a-944c-7daddf793ac9",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 58,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702250370,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "188c3ea1-78c6-4a5a-944c-7daddf793ac9",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702250370,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702250370,
+      "@type": "TemporalRuler"
+    },
+    "text": "You're welcome! Is there anything else you need help with?",
+    "seq": [
+      "Y",
+      "o",
+      "u",
+      "'",
+      "r",
+      "e",
+      " ",
+      "w",
+      "e",
+      "l",
+      "c",
+      "o",
+      "m",
+      "e",
+      "!",
+      " ",
+      "I",
+      "s",
+      " ",
+      "t",
+      "h",
+      "e",
+      "r",
+      "e",
+      " ",
+      "a",
+      "n",
+      "y",
+      "t",
+      "h",
+      "i",
+      "n",
+      "g",
+      " ",
+      "e",
+      "l",
+      "s",
+      "e",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "n",
+      "e",
+      "e",
+      "d",
+      " ",
+      "h",
+      "e",
+      "l",
+      "p",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      "?"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "188c3ea1-78c6-4a5a-944c-7daddf793ac9",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 58,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "f1867894-efe5-4149-b1c6-051dcafc999f",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "d68d0ed2-dbd2-4a46-9c22-df2c3d2693b1",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 71,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702251058,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "d68d0ed2-dbd2-4a46-9c22-df2c3d2693b1",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702251058,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702251058,
+      "@type": "TemporalRuler"
+    },
+    "text": "No problem at all! Let me know if you need any help with anything else.",
+    "seq": [
+      "N",
+      "o",
+      " ",
+      "p",
+      "r",
+      "o",
+      "b",
+      "l",
+      "e",
+      "m",
+      " ",
+      "a",
+      "t",
+      " ",
+      "a",
+      "l",
+      "l",
+      "!",
+      " ",
+      "L",
+      "e",
+      "t",
+      " ",
+      "m",
+      "e",
+      " ",
+      "k",
+      "n",
+      "o",
+      "w",
+      " ",
+      "i",
+      "f",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "n",
+      "e",
+      "e",
+      "d",
+      " ",
+      "a",
+      "n",
+      "y",
+      " ",
+      "h",
+      "e",
+      "l",
+      "p",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      " ",
+      "a",
+      "n",
+      "y",
+      "t",
+      "h",
+      "i",
+      "n",
+      "g",
+      " ",
+      "e",
+      "l",
+      "s",
+      "e",
+      "."
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "d68d0ed2-dbd2-4a46-9c22-df2c3d2693b1",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 71,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "ee0db6f3-123d-4982-afcf-549f7bdd9b5c",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "43e6b3a1-416b-4bd8-abd5-eb45dc0297fe",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 3,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702263006,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "SPEAKER",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "43e6b3a1-416b-4bd8-abd5-eb45dc0297fe",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702263005,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702263005,
+      "@type": "TemporalRuler"
+    },
+    "text": "yes",
+    "seq": [
+      "y",
+      "e",
+      "s"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "43e6b3a1-416b-4bd8-abd5-eb45dc0297fe",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 3,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "e72dd9c7-f96a-481d-a474-83ea11f45806",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "83eeae08-8645-4ed9-93c1-eb44ef22b732",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 39,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702263452,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "83eeae08-8645-4ed9-93c1-eb44ef22b732",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702263452,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702263452,
+      "@type": "TemporalRuler"
+    },
+    "text": "Sure thing! What do you need help with?",
+    "seq": [
+      "S",
+      "u",
+      "r",
+      "e",
+      " ",
+      "t",
+      "h",
+      "i",
+      "n",
+      "g",
+      "!",
+      " ",
+      "W",
+      "h",
+      "a",
+      "t",
+      " ",
+      "d",
+      "o",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "n",
+      "e",
+      "e",
+      "d",
+      " ",
+      "h",
+      "e",
+      "l",
+      "p",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      "?"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "83eeae08-8645-4ed9-93c1-eb44ef22b732",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 39,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "d2ca289a-8db3-47c8-a87d-b07ff75a4224",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "b69bfba3-7d4c-4b77-b929-5f54e5c376ce",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 74,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702264160,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "b69bfba3-7d4c-4b77-b929-5f54e5c376ce",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702264160,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702264160,
+      "@type": "TemporalRuler"
+    },
+    "text": "Got it! Do you have a question or need assistance with something specific?",
+    "seq": [
+      "G",
+      "o",
+      "t",
+      " ",
+      "i",
+      "t",
+      "!",
+      " ",
+      "D",
+      "o",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "h",
+      "a",
+      "v",
+      "e",
+      " ",
+      "a",
+      " ",
+      "q",
+      "u",
+      "e",
+      "s",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "o",
+      "r",
+      " ",
+      "n",
+      "e",
+      "e",
+      "d",
+      " ",
+      "a",
+      "s",
+      "s",
+      "i",
+      "s",
+      "t",
+      "a",
+      "n",
+      "c",
+      "e",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      " ",
+      "s",
+      "o",
+      "m",
+      "e",
+      "t",
+      "h",
+      "i",
+      "n",
+      "g",
+      " ",
+      "s",
+      "p",
+      "e",
+      "c",
+      "i",
+      "f",
+      "i",
+      "c",
+      "?"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "b69bfba3-7d4c-4b77-b929-5f54e5c376ce",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 74,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "4cf0099b-c301-4098-83c8-e085c974d7ae",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "0f0dca11-79cc-46c0-9fe3-a83cd25bc51d",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 54,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702276959,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "0f0dca11-79cc-46c0-9fe3-a83cd25bc51d",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702276959,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702276959,
+      "@type": "TemporalRuler"
+    },
+    "text": "You're welcome! Let me know if you need anything else.",
+    "seq": [
+      "Y",
+      "o",
+      "u",
+      "'",
+      "r",
+      "e",
+      " ",
+      "w",
+      "e",
+      "l",
+      "c",
+      "o",
+      "m",
+      "e",
+      "!",
+      " ",
+      "L",
+      "e",
+      "t",
+      " ",
+      "m",
+      "e",
+      " ",
+      "k",
+      "n",
+      "o",
+      "w",
+      " ",
+      "i",
+      "f",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "n",
+      "e",
+      "e",
+      "d",
+      " ",
+      "a",
+      "n",
+      "y",
+      "t",
+      "h",
+      "i",
+      "n",
+      "g",
+      " ",
+      "e",
+      "l",
+      "s",
+      "e",
+      "."
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "0f0dca11-79cc-46c0-9fe3-a83cd25bc51d",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 54,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "0f753b67-3988-4320-86d9-01c84fe0e837",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "18712990-5028-478d-95c5-b6f9470ecec8",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 41,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702277603,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "18712990-5028-478d-95c5-b6f9470ecec8",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702277603,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702277603,
+      "@type": "TemporalRuler"
+    },
+    "text": "No problem! How can I assist you further?",
+    "seq": [
+      "N",
+      "o",
+      " ",
+      "p",
+      "r",
+      "o",
+      "b",
+      "l",
+      "e",
+      "m",
+      "!",
+      " ",
+      "H",
+      "o",
+      "w",
+      " ",
+      "c",
+      "a",
+      "n",
+      " ",
+      "I",
+      " ",
+      "a",
+      "s",
+      "s",
+      "i",
+      "s",
+      "t",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "f",
+      "u",
+      "r",
+      "t",
+      "h",
+      "e",
+      "r",
+      "?"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "18712990-5028-478d-95c5-b6f9470ecec8",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 41,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "91058610-60e5-4808-95eb-5ae1f20fdefa",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "67ee7d84-bd2a-489a-8033-9232a17dcb47",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 16,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702279865,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "SPEAKER",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "67ee7d84-bd2a-489a-8033-9232a17dcb47",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702279865,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702279865,
+      "@type": "TemporalRuler"
+    },
+    "text": "what do you see?",
+    "seq": [
+      "w",
+      "h",
+      "a",
+      "t",
+      " ",
+      "d",
+      "o",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "s",
+      "e",
+      "e",
+      "?"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "67ee7d84-bd2a-489a-8033-9232a17dcb47",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 16,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "9f561d82-30b9-4581-9950-64127d836108",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "a17f32fa-c6cf-43c7-9731-be57358fafb9",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 269,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702279898,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "a17f32fa-c6cf-43c7-9731-be57358fafb9",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702279898,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702279898,
+      "@type": "TemporalRuler"
+    },
+    "text": "This looks like a living room. A man with glasses and a beard is sitting in a chair in a room with musical instruments, a clock on the wall, and a keyboard. I see a man, a clock, a keyboard, a lamp, a guitar, a backpack, a fan, a picture frame, a chair and a bookshelf.",
+    "seq": [
+      "T",
+      "h",
+      "i",
+      "s",
+      " ",
+      "l",
+      "o",
+      "o",
+      "k",
+      "s",
+      " ",
+      "l",
+      "i",
+      "k",
+      "e",
+      " ",
+      "a",
+      " ",
+      "l",
+      "i",
+      "v",
+      "i",
+      "n",
+      "g",
+      " ",
+      "r",
+      "o",
+      "o",
+      "m",
+      ".",
+      " ",
+      "A",
+      " ",
+      "m",
+      "a",
+      "n",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      " ",
+      "g",
+      "l",
+      "a",
+      "s",
+      "s",
+      "e",
+      "s",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "a",
+      " ",
+      "b",
+      "e",
+      "a",
+      "r",
+      "d",
+      " ",
+      "i",
+      "s",
+      " ",
+      "s",
+      "i",
+      "t",
+      "t",
+      "i",
+      "n",
+      "g",
+      " ",
+      "i",
+      "n",
+      " ",
+      "a",
+      " ",
+      "c",
+      "h",
+      "a",
+      "i",
+      "r",
+      " ",
+      "i",
+      "n",
+      " ",
+      "a",
+      " ",
+      "r",
+      "o",
+      "o",
+      "m",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      " ",
+      "m",
+      "u",
+      "s",
+      "i",
+      "c",
+      "a",
+      "l",
+      " ",
+      "i",
+      "n",
+      "s",
+      "t",
+      "r",
+      "u",
+      "m",
+      "e",
+      "n",
+      "t",
+      "s",
+      ",",
+      " ",
+      "a",
+      " ",
+      "c",
+      "l",
+      "o",
+      "c",
+      "k",
+      " ",
+      "o",
+      "n",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "w",
+      "a",
+      "l",
+      "l",
+      ",",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "a",
+      " ",
+      "k",
+      "e",
+      "y",
+      "b",
+      "o",
+      "a",
+      "r",
+      "d",
+      ".",
+      " ",
+      "I",
+      " ",
+      "s",
+      "e",
+      "e",
+      " ",
+      "a",
+      " ",
+      "m",
+      "a",
+      "n",
+      ",",
+      " ",
+      "a",
+      " ",
+      "c",
+      "l",
+      "o",
+      "c",
+      "k",
+      ",",
+      " ",
+      "a",
+      " ",
+      "k",
+      "e",
+      "y",
+      "b",
+      "o",
+      "a",
+      "r",
+      "d",
+      ",",
+      " ",
+      "a",
+      " ",
+      "l",
+      "a",
+      "m",
+      "p",
+      ",",
+      " ",
+      "a",
+      " ",
+      "g",
+      "u",
+      "i",
+      "t",
+      "a",
+      "r",
+      ",",
+      " ",
+      "a",
+      " ",
+      "b",
+      "a",
+      "c",
+      "k",
+      "p",
+      "a",
+      "c",
+      "k",
+      ",",
+      " ",
+      "a",
+      " ",
+      "f",
+      "a",
+      "n",
+      ",",
+      " ",
+      "a",
+      " ",
+      "p",
+      "i",
+      "c",
+      "t",
+      "u",
+      "r",
+      "e",
+      " ",
+      "f",
+      "r",
+      "a",
+      "m",
+      "e",
+      ",",
+      " ",
+      "a",
+      " ",
+      "c",
+      "h",
+      "a",
+      "i",
+      "r",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "a",
+      " ",
+      "b",
+      "o",
+      "o",
+      "k",
+      "s",
+      "h",
+      "e",
+      "l",
+      "f",
+      "."
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "a17f32fa-c6cf-43c7-9731-be57358fafb9",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 269,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  },
+  {
+    "files": [],
+    "@context": {
+      "TextSignal": "https://emissor.org#TextSignal",
+      "id": "@id",
+      "text": "https://emissor.org#text",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "seq": "https://emissor.org#seq",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "@context": {
+          "Mention": "https://emissor.org#Mention",
+          "id": "@id",
+          "segment": "https://emissor.org#segment",
+          "annotations": "https://emissor.org#annotations"
+        },
+        "id": "69ac3a90-a9c0-48c1-bcb1-f711d8dfad27",
+        "segment": [
+          {
+            "start": 0,
+            "container_id": "06daf7ab-420d-4d85-88a1-48402557c98d",
+            "@context": {
+              "Index": "https://emissor.org#Index",
+              "id": "@id",
+              "start": "https://emissor.org#start",
+              "stop": "https://emissor.org#stop",
+              "container_id": {
+                "@id": "https://emissor.org#container_id",
+                "@type": "@id"
+              }
+            },
+            "stop": 13,
+            "@type": "Index",
+            "_py_type": "emissor.representation.container-Index"
+          }
+        ],
+        "annotations": [
+          {
+            "source": "LEOLANI",
+            "timestamp": 1795702312618,
+            "type": "ConversationalAgent",
+            "@context": {
+              "Annotation": "https://emissor.org#Annotation",
+              "id": "@id",
+              "type": "https://emissor.org#type",
+              "value": "https://emissor.org#value",
+              "source": "https://emissor.org#source",
+              "timestamp": "https://emissor.org#timestamp"
+            },
+            "value": "LEOLANI",
+            "@type": "Annotation",
+            "_py_type": "emissor.representation.scenario-Annotation"
+          }
+        ],
+        "@type": "Mention"
+      }
+    ],
+    "id": "06daf7ab-420d-4d85-88a1-48402557c98d",
+    "modality": "TEXT",
+    "time": {
+      "start": 1795702312617,
+      "container_id": "3096176d-fe24-4417-a051-4da9a4380a5e",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795702312617,
+      "@type": "TemporalRuler"
+    },
+    "text": "See you later",
+    "seq": [
+      "S",
+      "e",
+      "e",
+      " ",
+      "y",
+      "o",
+      "u",
+      " ",
+      "l",
+      "a",
+      "t",
+      "e",
+      "r"
+    ],
+    "@type": "TextSignal",
+    "ruler": {
+      "start": 0,
+      "container_id": "06daf7ab-420d-4d85-88a1-48402557c98d",
+      "@context": {
+        "Index": "https://emissor.org#Index",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "stop": "https://emissor.org#stop",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "stop": 13,
+      "@type": "Index",
+      "_py_type": "emissor.representation.container-Index"
+    }
+  }
+]

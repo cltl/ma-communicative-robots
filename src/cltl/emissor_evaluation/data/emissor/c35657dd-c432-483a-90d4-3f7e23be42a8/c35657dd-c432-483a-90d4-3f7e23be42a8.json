@@ -1,0 +1,55 @@
+{
+  "signals": {
+    "image": "./image.json",
+    "text": "./text.json",
+    "audio": "./audio.json"
+  },
+  "@context": {
+    "Scenario": "https://emissor.org#Scenario",
+    "id": "@id",
+    "context": "https://emissor.org#context",
+    "signals": "https://emissor.org#signals",
+    "ruler": "https://emissor.org#ruler"
+  },
+  "id": "c35657dd-c432-483a-90d4-3f7e23be42a8",
+  "context": {
+    "location_id": "ef95bded-4303-4206-be07-2aa8a74d2fa4",
+    "objects": [],
+    "persons": [],
+    "speaker": {
+      "name": "Human",
+      "uri": "http://cltl.nl/leolani/world/human_speaker"
+    },
+    "location": "{'ip': '213.61.1.218', 'hostname': '240310756.ia.colt.net', 'city': 'Berlin', 'region': 'State of Berlin', 'country': 'DE', 'loc': '52.5244,13.4105', 'org': 'AS8220 COLT Technology Services Group Limited', 'postal': '10119', 'timezone': 'Europe/Berlin', 'readme': 'https://ipinfo.io/missingauth'}",
+    "@context": {
+      "ScenarioContext": "https://emissor.org#ScenarioContext",
+      "id": "@id",
+      "agent": "https://emissor.org#agent"
+    },
+    "agent": {
+      "name": "Leolani",
+      "uri": "http://cltl.nl/leolani/world/leolani"
+    },
+    "@type": "ScenarioContext",
+    "tenant": "test",
+    "_py_type": "cltl.combot.event.emissor-LeolaniContext"
+  },
+  "@type": "Scenario",
+  "ruler": {
+    "start": 1795597312213,
+    "container_id": "c35657dd-c432-483a-90d4-3f7e23be42a8",
+    "@context": {
+      "TemporalRuler": "https://emissor.org#TemporalRuler",
+      "id": "@id",
+      "start": "https://emissor.org#start",
+      "end": "https://emissor.org#end",
+      "container_id": {
+        "@id": "https://emissor.org#container_id",
+        "@type": "@id"
+      }
+    },
+    "end": null,
+    "@type": "TemporalRuler",
+    "_py_type": "emissor.representation.container-TemporalRuler"
+  }
+}

@@ -1,0 +1,175 @@
+[
+  {
+    "files": [
+      "audio/596b4f8e-8c6c-4aa2-b1d2-e0f4c93cd2c1.wav"
+    ],
+    "@context": {
+      "AudioSignal": "https://emissor.org#AudioSignal",
+      "id": "@id",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "array": "https://emissor.org#array",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [],
+    "id": "596b4f8e-8c6c-4aa2-b1d2-e0f4c93cd2c1",
+    "modality": "AUDIO",
+    "array": "",
+    "time": {
+      "start": 1795597312526,
+      "container_id": "c35657dd-c432-483a-90d4-3f7e23be42a8",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795597312761,
+      "@type": "TemporalRuler"
+    },
+    "@type": "AudioSignal",
+    "ruler": {
+      "@type": "MultiIndex",
+      "bounds": [
+        0,
+        0,
+        480,
+        1
+      ],
+      "@context": {
+        "MultiIndex": "https://emissor.org#MultiIndex",
+        "id": "@id",
+        "bounds": "https://emissor.org#bounds",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "container_id": "596b4f8e-8c6c-4aa2-b1d2-e0f4c93cd2c1",
+      "_py_type": "emissor.representation.container-MultiIndex"
+    }
+  },
+  {
+    "files": [
+      "audio/54738d84-ba59-44a4-a6ca-18cdccb67cc3.wav"
+    ],
+    "@context": {
+      "AudioSignal": "https://emissor.org#AudioSignal",
+      "id": "@id",
+      "modality": "https://emissor.org#modality",
+      "time": "https://emissor.org#time",
+      "files": "https://emissor.org#files",
+      "mentions": "https://emissor.org#mentions",
+      "array": "https://emissor.org#array",
+      "ruler": "https://emissor.org#ruler"
+    },
+    "mentions": [
+      {
+        "id": "c7958457-b02e-40a2-a2c4-d43cae2cc015",
+        "segment": [
+          {
+            "container_id": "54738d84-ba59-44a4-a6ca-18cdccb67cc3",
+            "stop": 1457280,
+            "start": 1369440,
+            "_py_type": "emissor.representation.util-PickleableDict"
+          }
+        ],
+        "annotations": [
+          {
+            "value": 1.0,
+            "type": "VadAnnotation",
+            "timestamp": 1795597406009,
+            "source": "WebRtcVAD",
+            "_py_type": "emissor.representation.util-PickleableDict"
+          }
+        ]
+      },
+      {
+        "id": "e11c31bc-6939-4e80-9d79-4b0c0f5d50f9",
+        "segment": [
+          {
+            "container_id": "54738d84-ba59-44a4-a6ca-18cdccb67cc3",
+            "stop": 1507680,
+            "start": 1457760,
+            "_py_type": "emissor.representation.util-PickleableDict"
+          }
+        ],
+        "annotations": [
+          {
+            "value": 1.0,
+            "type": "VadAnnotation",
+            "timestamp": 1795597409150,
+            "source": "WebRtcVAD",
+            "_py_type": "emissor.representation.util-PickleableDict"
+          }
+        ]
+      },
+      {
+        "id": "5c5ab59c-f8fb-4092-afe4-db6b60b87fc9",
+        "segment": [
+          {
+            "container_id": "54738d84-ba59-44a4-a6ca-18cdccb67cc3",
+            "stop": 1562880,
+            "start": 1508160,
+            "_py_type": "emissor.representation.util-PickleableDict"
+          }
+        ],
+        "annotations": [
+          {
+            "value": 1.0,
+            "type": "VadAnnotation",
+            "timestamp": 1795597412605,
+            "source": "WebRtcVAD",
+            "_py_type": "emissor.representation.util-PickleableDict"
+          }
+        ]
+      }
+    ],
+    "id": "54738d84-ba59-44a4-a6ca-18cdccb67cc3",
+    "modality": "AUDIO",
+    "array": "",
+    "time": {
+      "start": 1795597314848,
+      "container_id": "c35657dd-c432-483a-90d4-3f7e23be42a8",
+      "@context": {
+        "TemporalRuler": "https://emissor.org#TemporalRuler",
+        "id": "@id",
+        "start": "https://emissor.org#start",
+        "end": "https://emissor.org#end",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "end": 1795597428025,
+      "@type": "TemporalRuler"
+    },
+    "@type": "AudioSignal",
+    "ruler": {
+      "@type": "MultiIndex",
+      "bounds": [
+        0,
+        0,
+        1811040,
+        1
+      ],
+      "@context": {
+        "MultiIndex": "https://emissor.org#MultiIndex",
+        "id": "@id",
+        "bounds": "https://emissor.org#bounds",
+        "container_id": {
+          "@id": "https://emissor.org#container_id",
+          "@type": "@id"
+        }
+      },
+      "container_id": "54738d84-ba59-44a4-a6ca-18cdccb67cc3",
+      "_py_type": "emissor.representation.container-MultiIndex"
+    }
+  }
+]

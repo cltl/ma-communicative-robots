@@ -1,0 +1,54 @@
+{
+  "@context": {
+    "Scenario": "https://emissor.org#Scenario",
+    "id": "@id",
+    "context": "https://emissor.org#context",
+    "signals": "https://emissor.org#signals",
+    "ruler": "https://emissor.org#ruler"
+  },
+  "ruler": {
+    "@context": {
+      "TemporalRuler": "https://emissor.org#TemporalRuler",
+      "id": "@id",
+      "start": "https://emissor.org#start",
+      "end": "https://emissor.org#end",
+      "container_id": {
+        "@id": "https://emissor.org#container_id",
+        "@type": "@id"
+      }
+    },
+    "container_id": "408bd9bb-d3ce-4a93-a7be-c2b2822b5c99",
+    "end": null,
+    "start": 1795075516934,
+    "@type": "TemporalRuler",
+    "_py_type": "emissor.representation.container-TemporalRuler"
+  },
+  "signals": {
+    "image": "./image.json",
+    "text": "./text.json",
+    "audio": "./audio.json"
+  },
+  "context": {
+    "persons": [],
+    "agent": {
+      "uri": "http://cltl.nl/leolani/world/leolani",
+      "name": "Leolani"
+    },
+    "@context": {
+      "ScenarioContext": "https://emissor.org#ScenarioContext",
+      "id": "@id",
+      "agent": "https://emissor.org#agent"
+    },
+    "objects": [],
+    "location": "{'ip': '93.227.176.85', 'hostname': 'p5de3b055.dip0.t-ipconnect.de', 'city': 'Berlin', 'region': 'State of Berlin', 'country': 'DE', 'loc': '52.5323,13.3846', 'org': 'AS3320 Deutsche Telekom AG', 'postal': '10115', 'timezone': 'Europe/Berlin', 'readme': 'https://ipinfo.io/missingauth'}",
+    "@type": "ScenarioContext",
+    "speaker": {
+      "uri": "http://cltl.nl/leolani/world/human_speaker",
+      "name": "Human"
+    },
+    "location_id": "bbf9a9af-14ea-4857-a253-2aa665662c31",
+    "_py_type": "cltl.combot.event.emissor-LeolaniContext"
+  },
+  "id": "408bd9bb-d3ce-4a93-a7be-c2b2822b5c99",
+  "@type": "Scenario"
+}

@@ -1,0 +1,19 @@
+Scenario;Turn;Speaker;Response;llh;model_turn;max_llh
+3096176d-fe24-4417-a051-4da9a4380a5e;8de89fb4-5194-4719-9e0e-062edbd254c0;LEOLANI;Yo Do you want to talk to me?;0.5792118236422539;why , you want to talk to ? ;0.8982116505503654
+3096176d-fe24-4417-a051-4da9a4380a5e;188c3ea1-78c6-4a5a-944c-7daddf793ac9;LEOLANI;You're welcome! Is there anything else you need help with?;0.5970117740333081;""" ... is there anything else you can help ? ";0.8189968824386596
+3096176d-fe24-4417-a051-4da9a4380a5e;d68d0ed2-dbd2-4a46-9c22-df2c3d2693b1;LEOLANI;No problem at all! Let me know if you need any help with anything else.;0.7905499681830406;no one at all let me know if you need any help with anything ! ;0.8834407309691111
+3096176d-fe24-4417-a051-4da9a4380a5e;43e6b3a1-416b-4bd8-abd5-eb45dc0297fe;SPEAKER;yes;0.0;' ;0.9943114519119263
+3096176d-fe24-4417-a051-4da9a4380a5e;83eeae08-8645-4ed9-93c1-eb44ef22b732;LEOLANI;Sure thing! What do you need help with?;0.6064498098567128;, , what do you need help ? ;0.8216962851583958
+3096176d-fe24-4417-a051-4da9a4380a5e;b69bfba3-7d4c-4b77-b929-5f54e5c376ce;LEOLANI;Got it! Do you have a question or need assistance with something specific?;0.5274699705724533;do , do you have a problem or need help with something ? ;0.7209999928107629
+3096176d-fe24-4417-a051-4da9a4380a5e;0f0dca11-79cc-46c0-9fe3-a83cd25bc51d;LEOLANI;You're welcome! Let me know if you need anything else.;0.6784763753414154;""" gonna let me know if you need anything . ";0.8507119059562683
+3096176d-fe24-4417-a051-4da9a4380a5e;18712990-5028-478d-95c5-b6f9470ecec8;LEOLANI;No problem! How can I assist you further?;0.5124036432243884;no , how may i help you ? ;0.8004929982125759
+3096176d-fe24-4417-a051-4da9a4380a5e;67ee7d84-bd2a-489a-8033-9232a17dcb47;SPEAKER;what do you see?;0.6960397213697433;what do you ? ;0.9279665052890778
+3096176d-fe24-4417-a051-4da9a4380a5e;a17f32fa-c6cf-43c7-9731-be57358fafb9;LEOLANI;This looks like a living room. A man with glasses and a beard is sitting in a chair in a room with musical instruments, a clock on the wall, and a keyboard. I see a man, a clock, a keyboard, a lamp, a guitar, a backpack, a fan, a picture frame, a chair and a bookshelf.;0.6395343563053757;it looks like a music . a man with glasses and a beard is sitting in a chair in a room with musical instruments a clock on the wall and a second you see a ... a , a ... a - a - a , a - a picture , a chair and a . ;0.7833019159734249
+3096176d-fe24-4417-a051-4da9a4380a5e;06daf7ab-420d-4d85-88a1-48402557c98d;LEOLANI;See you later;0.6524241169293722;see you . ;0.9577547113100687
+408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;b16a282a-0aa2-47ce-a9a6-8d8a868eb75f;LEOLANI;Nice to see you! Do you want to talk to me?;0.6502654511820186;good to meet . do you want to talk to ? ;0.9331743283705278
+408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;be1338c8-c69d-4385-a1be-dc903298da22;SPEAKER;yes;0.0;' ;0.6322755217552185
+408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;94b230ad-31a1-4f57-a3a5-a9d1379bc7e0;LEOLANI;You seem quite sure.;0.2457407230976969;you are so . ;0.7671299129724503
+c35657dd-c432-483a-90d4-3f7e23be42a8;ef9723ce-bc87-41b4-9ed7-c0a3d2715cf9;LEOLANI;How's it going? Do you want to talk to me?;0.6817020297050476;is it ? do you want to talk to ? ;0.9653411448001862
+c35657dd-c432-483a-90d4-3f7e23be42a8;119aa5c4-022c-4877-ba62-dbe108cfb2d9;SPEAKER;yes;0.0;' ;0.9424078464508057
+c35657dd-c432-483a-90d4-3f7e23be42a8;ec995e0f-29ba-4b2e-bcac-fba49c489ac3;SPEAKER;Hello, I am testing the server.;0.3735145628452301;, i am calling the . ;0.700094905992349
+c35657dd-c432-483a-90d4-3f7e23be42a8;2b791c4f-042b-4cef-8a91-a5ddc7b0363e;SPEAKER;I feel a bit tired today.;0.377733272810777;i am a little better . ;0.7570058057705561
