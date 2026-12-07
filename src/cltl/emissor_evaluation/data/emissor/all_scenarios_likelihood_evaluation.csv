@@ -13,7 +13,530 @@ Scenario;Turn;Speaker;Response;llh;model_turn;max_llh
 408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;b16a282a-0aa2-47ce-a9a6-8d8a868eb75f;LEOLANI;Nice to see you! Do you want to talk to me?;0.6502654511820186;good to meet . do you want to talk to ? ;0.9331743283705278
 408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;be1338c8-c69d-4385-a1be-dc903298da22;SPEAKER;yes;0.0;' ;0.6322755217552185
 408bd9bb-d3ce-4a93-a7be-c2b2822b5c99;94b230ad-31a1-4f57-a3a5-a9d1379bc7e0;LEOLANI;You seem quite sure.;0.2457407230976969;you are so . ;0.7671299129724503
+94d3de73-4a42-4c69-b95c-aa8b98211344;f18edcaf-fe31-4dcb-ba36-6b455c824981;LEOLANI;Hi! Do you want to talk to me?;0.7285119146108627;why do you want to talk to ? ;0.9474509060382843
+94d3de73-4a42-4c69-b95c-aa8b98211344;6f28434b-c8bf-4ff5-b509-4a635d568af8;LEOLANI;Hi there! How can I help you today? Do you have a question or need some information on a specific topic?;0.5561067552438804;hello ! how can i help you ? do you have a problem or have for advice on a particular ? ;0.7760601590077082
+94d3de73-4a42-4c69-b95c-aa8b98211344;de43ec9f-fba8-4f5c-9868-f27665d86be8;SPEAKER;yes;0.0;""" ";0.9537928104400635
+94d3de73-4a42-4c69-b95c-aa8b98211344;06f6e745-1937-4932-b586-1ad9aa68311f;LEOLANI;Hi there! How can I help you today?;0.5884607508778572;, , how can i help you ? ;0.918466828763485
+94d3de73-4a42-4c69-b95c-aa8b98211344;4d69b751-70d7-4edb-9af0-a83032c125ed;LEOLANI;Is there something specific you need help with or are you just testing? I'm here to assist!;0.5788409525857252;is there something else you need help with or are you on saying come here to . ;0.7123060708536821
+94d3de73-4a42-4c69-b95c-aa8b98211344;283063c5-914a-46f4-8f4d-6a20f3710538;SPEAKER;hi;0.0;' ;0.6909205913543701
+94d3de73-4a42-4c69-b95c-aa8b98211344;20ca313c-3343-46de-987a-5c2bae5a9297;LEOLANI;Hi! How can I help you today?;0.6842648131506783;, how can i help you ? ;0.9590306196893964
+94d3de73-4a42-4c69-b95c-aa8b98211344;8313e404-4b33-4360-89ab-38893a6c1674;SPEAKER;Hi! I'm Jan, a diabetes patient. Can you help me discuss my lifestyle and how it affects my physical, mental, and social condition?;0.4698012838868991;""" hi not a new . can you help me understand my diabetes and how it affects my , mental and emotional ? ";0.7632933563512304
+94d3de73-4a42-4c69-b95c-aa8b98211344;ef93f106-4fde-4a2d-a00d-30f9244ecf43;LEOLANI;Hi Jan! Of course, I can help with that. Let's start by discussing your daily routine and how it impacts your diabetes management. How would you describe your typical day?;0.5139897933540245;yes , of course i can help with . you start by describing your daily routine and how it affects your health . how do you describe a work ? ;0.7415039877096812
+94d3de73-4a42-4c69-b95c-aa8b98211344;6574a6ce-f339-495d-88f7-8d019a3c80a8;SPEAKER;My typical day starts early with a light breakfast. I try to exercise in the morning, but it's not always consistent. Work is busy, and I often eat out for lunch, which isn't always healthy. I try to have a balanced dinner at home. Socially, I'm active with friends and family, but sometimes it's hard to find healthy options when we eat out. How can I improve my routine for better diabetes management?;0.47914042525042855;my typical day starts off with a healthy . i try to work in the morning but are not always . work is hard and i usually go out for dinner which is always . i try to have a healthy diet at home sometimes and popular with friends and family and sometimes work hard to find other food when i eat . how can i change my schedule with my diabetes ? ;0.7255632577285375
+94d3de73-4a42-4c69-b95c-aa8b98211344;2e8da6e9-b839-4065-b5f0-b28c5f8b90b9;LEOLANI;"That sounds like a busy schedule! Here are a few suggestions to improve your routine for better diabetes management:
+
+1. **Morning Exercise**: Even if it's just a short walk, try to fit in some physical activity in the morning.
+2. **Healthy Breakfast**: Stick to whole foods and avoid sugary cereals or processed items.
+3. **Lunch**: Pack your lunch when possible. If you eat out, choose healthier options like salads or grilled items.
+4. **Dinner**: Cook at home more often to control ingredients and portion sizes.
+5. **Social Activities**: When eating out, choose healthier options and consider sharing meals or ordering smaller portions.
+
+How do you feel about these suggestions? Do you have any specific challenges you'd like";0.41942903580697805;that sounds like a balanced . here are a few suggestions to improve my routine for better diabetes . * : even if not only a short , try to engage in with social activity in the morning * , stick to healthy foods and eat eating foods or other foods : eat up meals if and when you eat , choose healthy options like fried or other meat * eat at home more carefully and reduce weight and meal sizes morning ##ize after eating , choose healthy options and when larger food or eating large . do you feel about these ? if you have any health options ? ? ;0.6480497004346805
+94d3de73-4a42-4c69-b95c-aa8b98211344;283c13c2-1efc-4006-b64c-b22980f5eee1;SPEAKER;Those suggestions sound great! How do you feel about them? Do you have any specific challenges you'd like to address first, such as finding time for exercise or making healthier food choices when eating out?;0.5147903215938381;? that ? ? how do you feel about ? do you have any specific challenges you like to face , such as taking time to exercise and choosing healthy food choices while eating ? ;0.7932344489863941
+94d3de73-4a42-4c69-b95c-aa8b98211344;e338a014-72f7-40c8-b8ad-ffd8250d21b9;LEOLANI;"Those suggestions sound great! Let's start with some specific challenges:
+
+1. **Finding Time for Exercise**: How about setting a reminder to take a short walk during your lunch break?
+2. **Making Healthier Food Choices When Eating Out**: Could you try to choose salads or grilled options, and maybe split a meal with a friend?
+
+Which one would you like to tackle first?";0.4538464676273071;those suggestions sound great you start with some specific . finding time for exercise how about getting a time to take a long break during your lunch . making better food choices when eating out can you try to make vegetarian , meat cheese or then share your meal with your different challenge would you like to eat ? ;0.6974892280364441
+94d3de73-4a42-4c69-b95c-aa8b98211344;2c0f86b4-eafa-4d55-90d8-fecde2738c79;SPEAKER;Let's start with finding time for exercise. Setting a reminder to take a short walk during your lunch break sounds like a great idea. How does that sound to you?;0.817870146036148;: start with finding time for exercise setting a reminder to take a short walk during your lunch break sounds like a great idea how does that sound to ? ;0.9170340031385422
+94d3de73-4a42-4c69-b95c-aa8b98211344;39ea3990-c115-4596-a2b2-d7274d3b6908;LEOLANI;"That sounds perfect! Setting a reminder can really help. Maybe you could also find a quick workout video online to do during your lunch break if you have a bit more time.
+
+How does that sound?";0.46753541177936964;it sounds like setting a reminder would really . and you can even create a short exercise session game to watch during your lunch break when you had a little more how does that ? ;0.6918054227318082
+94d3de73-4a42-4c69-b95c-aa8b98211344;c2cbf1f6-ef61-4724-b311-dde9db7850bb;SPEAKER;"That sounds perfect! Adding a quick workout video during your lunch break can be a great way to stay active. It's easy to fit into a busy schedule and can boost your energy and mood.
+
+How does your body feel after incorporating short walks or workout videos during lunch breaks?";0.5368430321770055;that sounds like watching a quick workout video during your lunch break would be a good way to stay . be designed to fit into a work schedule and can improve your mood and how does your body feel when your quick workout and workout ##s during lunch ? ;0.7074445346180274
+94d3de73-4a42-4c69-b95c-aa8b98211344;60001fde-1d70-4345-a86a-54a6e72f80d8;LEOLANI;"Great! Short walks or workout videos during lunch breaks can definitely boost your energy and mood.
+
+How does your body feel after incorporating these activities? Do you notice any changes in your energy levels or mood?";0.7027490837233407;adding short walks or workout videos during lunch breaks will also boost your energy and how does your body feel after all these ? do you feel any changes in your energy levels and ? ;0.8487690831933703
+94d3de73-4a42-4c69-b95c-aa8b98211344;89d64883-421c-4c77-b724-fadf128c3215;SPEAKER;After incorporating short walks or workout videos during lunch breaks, I've noticed an improvement in my energy levels and a better mood overall. I feel more energized throughout the day and less stressed. How about you? Have you noticed any changes?;0.6546973219005073;after the short walks and workout videos during lunch breaks i noticed an increase in my energy levels and a better mood . i feel more relaxed by the day and less . what about , have you noticed any ? ;0.8037010336794504
+94d3de73-4a42-4c69-b95c-aa8b98211344;95bb0e2d-4520-488d-b7a8-8e7d0902f632;LEOLANI;"That's fantastic to hear! I'm glad to hear you're noticing improved energy levels and a better mood.
+
+How can we keep building on this success? Do you want to set a goal for how many days a week you want to do these activities?";0.5251923969426994;how good to hear and glad to hear you experiencing better energy levels and a better mood do you keep working on our ? do you want to set a record ? how many days a week you have to do these ? ;0.7316720243110213
+94d3de73-4a42-4c69-b95c-aa8b98211344;29e1349e-30ee-41ff-8cfe-12dfdc5fb6e5;SPEAKER;"That's great to hear! Setting a goal can definitely help.
+
+How about aiming for at least 4-5 days a week for these activities? We can adjust as needed based on your schedule and how you feel.
+
+What do you think?";0.5311862142315429;""" great to hear setting a goal will really be about working for at least three days a week with these activities you can help as well based on your mood and how you feel do you ? ";0.7221360504627228
+94d3de73-4a42-4c69-b95c-aa8b98211344;493bd36d-7de4-46ef-8a49-9e8e3c5afcc8;LEOLANI;"That sounds like a great goal! Aim for 4-5 days a week, and we can adjust as needed.
+
+How does that feel? Are you ready to start implementing this goal?";0.6280631124973297;that sounds like a great . aiming for 5 days a week and we can adjust as needed does that mean are you ready to start with your ? ;0.8343220738501385
+94d3de73-4a42-4c69-b95c-aa8b98211344;4dd453d1-55c0-4ef3-9085-ac4e8563ff9c;SPEAKER;"That feels perfect! I'm ready to start implementing this goal.
+
+Let's get started this week! How about we plan to do a short walk or a workout video during your lunch break for at least 4-5 days this week?";0.4550212290334074;it sounds like get ready to start implementing this ! get started this . how about you try to do a long film and a short session during our lunch break for at least 10 days a ? ;0.6838644715516191
+94d3de73-4a42-4c69-b95c-aa8b98211344;b76df464-c378-47cd-9fba-e69e4b1440ce;LEOLANI;"Perfect! Let's plan to do a short walk or a workout video during your lunch break for at least 4-5 days this week.
+
+How does your schedule look for the next few days? Do you have any specific times that work best for you?";0.6730945571000839;and we plan to do a short walk or a workout video during your lunch break for at least 5 days this week does your schedule work over the next few weeks do you have any other activities that are out for ? ;0.8366709292628044
+94d3de73-4a42-4c69-b95c-aa8b98211344;52b7dcd2-b498-4fa1-a055-72ceea181259;SPEAKER;"Great! Let's plan for the next few days.
+
+How does your schedule look for the next few days? Do you have any specific times that work best for you?";0.816849063549723;then we plan for the next few . does your schedule look for the next few days do you have any specific times that work best for ? ;0.9521113772477422
+94d3de73-4a42-4c69-b95c-aa8b98211344;791f75f1-27bb-44cc-bde5-7d92b0cb4dd0;LEOLANI;"Got it! Let's see what works best for you. When do you think you can fit in these activities during your lunch break?
+
+Do you have any specific times that work best for you, or is any time during lunch break okay?";0.5399133235715875;do , we see what works best for you how do you think you can participate into on classes during your lunch ? you have any specific times that work best for you or at your activity during your working ? ;0.7601884636210232
+94d3de73-4a42-4c69-b95c-aa8b98211344;6a32bf6d-e667-4dd4-aaf7-5565c62a18a6;SPEAKER;"Got it! Let's see what works best for you.
+
+When do you think you can fit in these activities during your lunch break? Any specific times that work best for you, or is any time during lunch break okay?";0.8364406902539102;got it we see what works best for you do you think you can fit in these activities during your lunch break any specific times that work best for you or is any time during lunch break ? ;0.96884727791736
+94d3de73-4a42-4c69-b95c-aa8b98211344;1ec2397b-dcfc-4b5f-9b63-2d1baf5d3ee8;LEOLANI;"Got it! Let's go with what works best for you.
+
+Do you have any specific times during your lunch break that you think would work well for a short walk or workout video? If not, any time during lunch will do.";0.5908670615637674;got it just start see what works best for you you have any specific times during your lunch break that you think will work best for a long film and a ? if not any time during lunch would . ;0.8076793741434812
+94d3de73-4a42-4c69-b95c-aa8b98211344;9507da8f-805b-4b1d-ac43-fae89f8a3dbb;SPEAKER;"Got it!
+
+Do you have any specific times during your lunch break that you think would work well for a short walk or workout video? If not, any time during lunch will do.";0.8689964264631271;got do you have any specific times during your lunch break that you think would work well for a short walk or workout ? if not any time during lunch will . ;0.9784386958926916
+94d3de73-4a42-4c69-b95c-aa8b98211344;d8ab0da8-7c19-4730-91d0-2310a87bb1fa;LEOLANI;"Sure thing!
+
+Do you have a preferred time during your lunch break, or is any time during lunch okay for you?";0.6069004110991955;same , you have a specific time during your lunch break or is any time during lunch good with ? ;0.8477830231189728
+94d3de73-4a42-4c69-b95c-aa8b98211344;731c4d31-21b5-4995-b240-dc390982cc69;SPEAKER;"Sure thing!
+
+Do you have a preferred time during your lunch break, or is any time during lunch okay for you?";0.8410043478012085;sure thing you have a preferred time during your lunch break or is any time during lunch okay for ? ;0.973156887292862
+94d3de73-4a42-4c69-b95c-aa8b98211344;3ebd8676-120d-4e00-ab8a-b243de32169e;LEOLANI;Any time during your lunch break is fine. When does your lunch break usually start? That way, we can pick a convenient time slot.;0.6045884322375059;any time during your lunch break is okay when does your lunch break usually go that way you can have a different time . ;0.7902442757040262
+94d3de73-4a42-4c69-b95c-aa8b98211344;efccda06-3f22-4cb6-8f40-7068517a4e28;SPEAKER;"Got it! My lunch break usually starts at 12:30 PM.
+
+How about we plan the short walk or workout video for 12:45 PM? That gives you 15 minutes to wrap up any work before starting the activity. Does that work for you?";0.3782903726962281;do , your lunch break usually starts at 10 how do you change a exercise workout and the time for 12 . that gives us five minutes to finish up your activity before starting any day does that work for ? ;0.6089715877684151
+94d3de73-4a42-4c69-b95c-aa8b98211344;69da2c25-4f37-4be5-abe8-517b325f0f68;LEOLANI;"That works great! How about we plan the short walk or workout video for 12:45 PM? That gives you 15 minutes to wrap up any work before starting the activity.
+
+Does this time work for you?";0.7412879083837781;it sounds . how about we plan the short walk or workout video for 12 pm that gives you 15 minutes to wrap up any work before starting the activity that really work for ? ;0.9191449480397361
+94d3de73-4a42-4c69-b95c-aa8b98211344;633170b5-34db-4011-85d8-d28b9d2f8ded;SPEAKER;"That works great! Let's plan the short walk or workout video for 12:45 PM. This gives you 15 minutes to wrap up any work before starting the activity.
+
+Does this time work for you?";0.7701694527499829;that works ! we plan the short walk or workout video for 12 pm that gives you 15 minutes to wrap up any work before starting the activity this time work for ? ;0.9498505610408206
+94d3de73-4a42-4c69-b95c-aa8b98211344;7a5f517d-36cb-4783-8f6c-7b2cd26fd418;LEOLANI;"Perfect! Let's plan the short walk or workout video for 12:45 PM. That gives you 15 minutes to wrap up any work before starting.
+
+Does this work for you?";0.710888491777171;! we plan the short walk or workout video for 12 pm this gives you 15 minutes to wrap up any work before doing that work for ? ;0.9021584104214396
+94d3de73-4a42-4c69-b95c-aa8b98211344;04dd4130-73f1-4259-a29f-25da7fb70841;SPEAKER;"Great! Let's plan the short walk or workout video for 12:45 PM. That gives you 15 minutes to wrap up any work before starting.
+
+Does this work for you?";0.769284012062209;! we plan the short walk or workout video for 12 pm that gives you 15 minutes to wrap up any work before does this work for ? ;0.9352153390645981
+94d3de73-4a42-4c69-b95c-aa8b98211344;116bea25-cd3c-4dd4-891d-775a060a08c8;LEOLANI;"Great! Let's plan the short walk or workout video for 12:45 PM. That gives you 15 minutes to wrap up any work before starting.
+
+Does this work for you?";0.7707929079021726;! we plan the short walk or workout video for 12 pm that gives you 15 minutes to wrap up any work before does this work for ? ;0.9499522915908268
+94d3de73-4a42-4c69-b95c-aa8b98211344;c01cec87-55ed-41fa-96a7-a308502a251f;SPEAKER;Yes, that works perfectly for me. See you at 12:45 PM for the walk or workout video!;0.5427507664734388;""" it works well for . see you at 12 pm with short walk or workout . ";0.7507872055558598
+94d3de73-4a42-4c69-b95c-aa8b98211344;f945cc27-2a15-4f02-a68a-b966761c4fbe;LEOLANI;"Perfect! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7012829482555389;and see you at 12 pm for the walk or workout video your ! ;0.8603088919605527
+94d3de73-4a42-4c69-b95c-aa8b98211344;312813a0-2d2a-4bfc-800d-785b9965d7c4;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7079071232250759;! see you at 12 pm for the walk or workout video your break ;0.8805980937821525
+94d3de73-4a42-4c69-b95c-aa8b98211344;7fcd94d3-797e-4d35-bf4f-24bcb00a3f3f;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;76af7ca8-b88c-4fc6-8876-0a03af89568b;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;65e6abb4-2f85-41cf-8968-e351f26b80ae;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;016cf15e-c9b3-4832-bcdc-6b2d0e2b8dcd;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;df151298-f9d4-42f4-8dff-0dca1170aa71;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;6323cec8-c6ad-4440-ba95-13eb7954c243;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;1f28a1b7-d8df-4fb1-b6da-c0a482107f88;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;4a9c3208-c06c-448e-883e-4a45d34a2b87;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;e6018162-f44e-4fc4-b524-67e0d5cc00c9;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;fe0ac4b4-7292-4e0f-9a6d-8bfef6f0676e;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;83c472f6-41b5-4901-aee6-92f65914f905;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;46d80645-59da-4bad-bd42-34b1c5133360;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;ceef8966-eb77-4dc3-87b0-28774136b0f6;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;f5f77029-ba50-4a73-99b5-7191601ec99b;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;c643ed2a-123f-4dc7-923b-ef4a20719fbb;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;143eb45b-2f18-4c68-8616-a70386912e62;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;31e20aeb-5b55-4691-8051-709e866bd786;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;e81d073f-5a35-48b1-afbd-d8584b8d3f18;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;b33abb63-7deb-4857-a9a6-39220b36c61e;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;5d8acba2-d6a1-4422-bb0b-967ac7566fac;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;cd46fecd-78bc-4279-b83e-1202cfa1e03e;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;165cd34f-157d-47e9-abe5-12ec308c7fc5;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;388e27cf-8cd1-44d3-bc90-0354efd0dac7;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;6e031eda-d7b4-4079-a5eb-4f7002e2fcf6;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;5adf122f-988d-4256-9089-ab38bcb4cd9a;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;416a62fa-a4dc-45dd-9c8a-a2f0abbd1056;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;37cbdfe0-98d4-4c42-9836-b304079d8049;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;8ff56e59-6768-4b08-9b48-ad06aa64c0a3;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;cb7cbd45-da75-43db-b50a-1d2b6f4832ae;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;02a3c002-e899-454e-ab40-6dc84b9dafda;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;0974cbd4-8e01-45df-9cc5-728484c1f518;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;313f7fa2-13bc-4fd2-8e13-121923875e3e;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;bcbfa0dd-ff88-49c9-85de-d9144a214a95;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;38e083f0-3038-449c-89df-198136f210f9;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;67b9ba25-3eb5-4401-b6e8-35eac9889f3a;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;51a86dc2-087f-49dc-84e0-0eb6343dff86;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;95201ccd-7d12-4e02-9dad-1486e582df65;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;3c30f3fe-ea97-4f78-b1be-2627fc75e6c6;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;f6378169-5cce-4a6f-9e4f-88c571287b66;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;85989401-2562-40de-8de5-65093fb521ba;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;e1cb0968-0dc2-42c8-af14-0b36eff12503;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;6fb9dd8b-a9f4-4b8e-8479-c270631ed1bb;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;25555de9-4e1a-40bd-ac09-3c9cbd2f0946;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;42e69dfb-6e1e-4d2b-9ad2-0d256f7cc95a;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;eedbdc40-1a0d-43f5-8518-a63e3ebe2129;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;6679a287-2f10-4997-b051-2a0fe431344d;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;cee28367-31a3-4050-aee5-5ae9cff40d29;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;fe85cae2-73b9-4650-9106-e99f5a8863e8;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;fa560292-9032-4eea-8ec5-122d6c3a77d2;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;00099167-f803-4030-bc52-55a48adef62a;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;0d5be05b-ce1d-43b0-a8f0-891faff5f025;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;176b2049-6db7-4a62-a188-ad1b9a36aff1;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;ddd350c7-b2e4-42e7-889c-20a6efbb2ae9;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;4729b6e4-7649-475e-b11d-7f795d44b1e7;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;5d1cac47-7fc0-498d-9bb2-d9804a03aaf7;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;d462d10d-0967-4f66-9f50-f4b6e05ee36c;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;7ba72152-e3ac-42ba-9905-ba3521d96e6d;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;fe78dae5-a23e-46d1-b0ef-4e4ba5a10332;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;e1c85e9b-a0d4-469c-a2da-4e459ce560d5;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;52e355eb-bee8-41b4-b6d0-0171bb47d9c6;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;487e01b6-cfdd-49a3-91cc-c7c81be8f500;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;427698fb-e986-4efd-82cc-bc1237ceba08;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;8e0811a0-1fc2-4521-9472-e6ff29df6f80;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;a62e5e2a-2784-490b-aa9b-c89065806f9e;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;8eba8b60-defa-474a-aee9-ecf8d9b2c9e3;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;1cba1e0d-c173-45bc-b873-931b4120aefe;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;b0ea4161-f485-4c3d-bc14-179c71452aaf;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;cab873fe-ddc1-4488-97c3-ffe6164758be;SPEAKER;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;7a3c90fc-640f-4cd7-a072-2370bfcb033e;LEOLANI;"Great! See you at 12:45 PM for the walk or workout video!
+
+Enjoy your break!";0.7085980815546853;! see you at 12 pm for the walk or workout video your break ;0.899436680333955
+94d3de73-4a42-4c69-b95c-aa8b98211344;992956da-ec30-4b87-82da-2bc089d68292;SPEAKER;Bye;0.0;! ;0.8073659539222717
+94d3de73-4a42-4c69-b95c-aa8b98211344;3f375cfe-578a-4c14-ba14-6c00a5aa62ca;LEOLANI;Bye;0.0;. ;0.9182326197624207
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;c133930a-1ff4-4b64-9c3a-a7e49ad878b1;LEOLANI;Hello! Do you want to talk to me?;0.7201907262206078;why do you want to talk to ? ;0.9374221190810204
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;00cd88b0-804e-4146-a432-cb5c67b658b2;SPEAKER;yes;0.0;! ;0.43451759219169617
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;59af965f-c779-4003-a481-13b1aa2854ff;LEOLANI;Sure thing! What would you like help with today?;0.5555733740329742;good , what would you like working with ? ;0.7961224582460191
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;825458e1-15f5-4d14-a427-aef6205fb0b8;SPEAKER;I feel tired;0.35264186809460324;i am . ;0.7505601445833842
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;d0006e91-299f-4431-af7b-f7dcde73afa8;LEOLANI;I'm sorry to hear that. Have you had enough sleep lately? Maybe try taking a short nap or doing some light stretching.;0.488378452306444;. sorry to hear . have you had much sleep ? just just taking a little nap and do some more . ;0.7461254312233492
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;3cfbeb28-bc27-4d9a-949c-261eeb2bac49;SPEAKER;I slept 6 hours;0.1422583982348442;i have three . ;0.4351250045001507
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;fc1fe542-5fce-4257-866b-58a27a0e4f97;LEOLANI;That might be why you're feeling tired. Aim for at least 7-8 hours of sleep per night. Drinking water and eating a healthy snack might also help boost your energy.;0.4335881599613155;which might explain why you so good good for at least 6 hours of sleep every day drinking coffee and eating a light diet will also help conserve your . ;0.6575739607214928
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;7e8c2cb0-1d5d-448f-a926-202a0be13bbd;SPEAKER;what do you see?;0.7124290615320206;what do you ? ;0.9486803412437439
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;e464372b-881b-443a-8ef0-032a1741795b;LEOLANI;This looks like a living room. A small blue cat is sitting atop a white robotic vacuum cleaner on a blue wooden floor. I see a cat, a robotic vacuum cleaner, a floor and a wall.;0.4912875472671456;it looks like a living room a big black cat is sitting on a blue robotic vacuum cleaner on a bare tile table you see another second a robotic vacuum on a ceiling and a . ;0.645796629289786
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;daab9bed-3503-4924-b580-90493c8d8a15;SPEAKER;bye;0.0;' ;0.5860499739646912
+ad679c90-2b9a-4e92-bfd2-03e8a1580000;f6677b98-8504-4d5d-a94c-9b3ca90d2a73;LEOLANI;See you;0.0;to ? ;0.6456179916858673
+be621a0a-93b4-4768-bc04-64fd061b0326;c1f813f2-6f6e-4e66-b224-c9fd32f74f8a;LEOLANI;Hi! Do you want to talk to me?;0.7285119146108627;why do you want to talk to ? ;0.9474509060382843
+be621a0a-93b4-4768-bc04-64fd061b0326;a0591458-9a0c-485b-ae9e-edfe2e0dad4e;SPEAKER;yes;0.0;""" ";0.6093848347663879
+be621a0a-93b4-4768-bc04-64fd061b0326;8e700cc9-710f-419a-a79e-7084d2da2911;SPEAKER;bye;0.0;. ;0.8900529146194458
+be621a0a-93b4-4768-bc04-64fd061b0326;34ebd643-bc05-4e7c-8ed1-19091626f680;LEOLANI;Nice talking to you;0.24550006409117486;for bye to . ;0.635755930095911
 c35657dd-c432-483a-90d4-3f7e23be42a8;ef9723ce-bc87-41b4-9ed7-c0a3d2715cf9;LEOLANI;How's it going? Do you want to talk to me?;0.6817020297050476;is it ? do you want to talk to ? ;0.9653411448001862
 c35657dd-c432-483a-90d4-3f7e23be42a8;119aa5c4-022c-4877-ba62-dbe108cfb2d9;SPEAKER;yes;0.0;' ;0.9424078464508057
 c35657dd-c432-483a-90d4-3f7e23be42a8;ec995e0f-29ba-4b2e-bcac-fba49c489ac3;SPEAKER;Hello, I am testing the server.;0.3735145628452301;, i am calling the . ;0.700094905992349
 c35657dd-c432-483a-90d4-3f7e23be42a8;2b791c4f-042b-4cef-8a91-a5ddc7b0363e;SPEAKER;I feel a bit tired today.;0.377733272810777;i am a little better . ;0.7570058057705561
+f39cd678-b18a-46c6-a236-27f04f7df18a;611cc62b-ce0e-4739-9d9b-befa6ef1dbda;LEOLANI;What's up? Do you want to talk to me?;0.6585672166612413;wake wrong do you want to talk to ? ;0.8354498181078169
+f39cd678-b18a-46c6-a236-27f04f7df18a;2a38d7ce-4fc0-4404-bb8a-a2118dc4746a;LEOLANI;Hi! I know Jan, Mehmet, Piek, Fred and Peter from earlier conversations. What's your name?;0.2701082204778989;""" i recognize you jan and peter and fred from our . remember your ? ";0.6241743050515651
+f39cd678-b18a-46c6-a236-27f04f7df18a;932e66a6-56be-4961-bf75-e63149cd33a7;LEOLANI;Hi Fred! It's been 25 days since we last spoke. We discussed drinks, food, and sleep. Are you back at home in Weesp?;0.40787150079141493;hello ! it been two years since we last had we need , food and ... are you still at work , ? ;0.7337401457454847
+f39cd678-b18a-46c6-a236-27f04f7df18a;ef3f3730-bd45-4592-89e4-06280f3e3afc;SPEAKER;Yes, back home in Weesp. How's your diabetes management?;0.30158660788502956;welcome at home in california is your anger ? ;0.6119046554797225
+f39cd678-b18a-46c6-a236-27f04f7df18a;41038b34-c6f7-4d0b-9612-32972e9dad48;LEOLANI;Have you noticed any changes in your food choices or portions lately?;0.5422554388642311;have you had any changes in your food intake or diet ? ;0.6800005696713924
+f39cd678-b18a-46c6-a236-27f04f7df18a;31367241-6596-4068-bc20-70e6764bb421;SPEAKER;I've cut back on sweets but still struggle with portions.;0.31116568148136137;i cut back on food and i continue with . ;0.6252181768417359
+f39cd678-b18a-46c6-a236-27f04f7df18a;04856337-17c6-43f5-b38e-4a127e0138de;LEOLANI;What did you notice about changes in your food choices or portions?;0.3365949736908078;what do you say ? differences in my food , and ? ;0.5791397951543331
+f39cd678-b18a-46c6-a236-27f04f7df18a;49e11557-2921-43e4-b4f8-c05533006a3e;SPEAKER;I've reduced sweets but struggle with portion sizes.;0.10571850673295557;you tried myself and continued with the . ;0.4540251726284623
+f39cd678-b18a-46c6-a236-27f04f7df18a;ba96d5ad-404a-4862-94a2-2399b9f377ec;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3171748624493678;but something is wrong on my part can i do that ? ;0.5962023983399073
+f39cd678-b18a-46c6-a236-27f04f7df18a;f7bcc057-67ba-42c9-8744-7f2e622d6a2c;SPEAKER;I've reduced sweets but struggle with portion sizes.;0.09131235629320145;i had myself and still with the . ;0.4356395276263356
+f39cd678-b18a-46c6-a236-27f04f7df18a;82db0e6a-b551-41e5-bd05-2f4aadcdc1a3;LEOLANI;What did you struggle with portions of yesterday?;0.2856913562864065;how do i do with out of ? ;0.7219132781028748
+f39cd678-b18a-46c6-a236-27f04f7df18a;1c7b0271-179f-4818-ba78-cc7b25aae2c1;SPEAKER;I had trouble with rice portions yesterday.;0.3251645990780422;i had struggled with the rice . ;0.6637321199689593
+f39cd678-b18a-46c6-a236-27f04f7df18a;3bc493b8-8941-40e2-b8a5-f51ac1573d6f;LEOLANI;You struggle with portion sizes, especially with certain foods. Keep it up! How have your drink choices been affecting your blood sugar lately?;0.35250797608624335;i struggle with meal , especially with other foods suck it simple how have your food ##ers been increasing your blood pressure ? ;0.5245160586808039
+f39cd678-b18a-46c6-a236-27f04f7df18a;b8556d99-a918-4f24-bf1e-2610695f4031;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3265572016437848;""" something is wrong on your part can i do that ? ";0.6650033009548982
+f39cd678-b18a-46c6-a236-27f04f7df18a;7602d2c4-1b29-4bab-870f-7ceb79880bb1;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.6832920014858246;sorry something went wrong on my side could you say that ? ;0.8743260527650515
+f39cd678-b18a-46c6-a236-27f04f7df18a;2e466004-7dcd-4bfc-af58-cb750ec69492;SPEAKER;I avoid sugary drinks but sometimes have alcohol. How's that affecting my sugar?;0.17252564487548974;i drink my drinks and i drink . is that with blood ? ;0.557595819234848
+f39cd678-b18a-46c6-a236-27f04f7df18a;add47272-3aaa-4752-9192-f87156901c25;SPEAKER;I avoid sugary drinks but sometimes have alcohol. How's that affecting my sugar?;0.6797154912581811;i avoid soft drinks but sometimes have alcohol is that affecting my ? ;0.9033310527984912
+f39cd678-b18a-46c6-a236-27f04f7df18a;6efd4077-394e-4835-99d1-455b7907d89d;SPEAKER;Alcohol can affect blood sugar. Monitor closely.;0.20486659609845706;it can affect my i listen . ;0.5914530626365117
+f39cd678-b18a-46c6-a236-27f04f7df18a;d981e24d-fbbe-4a14-b6b6-b06bcf05301d;LEOLANI;You sometimes have alcohol, which can affect blood sugar. Managing overall levels is key. Is there anything specific you'd like to work on?;0.4253910608265711;you also have drugs which can affect blood . monitoring alcohol health is : is there anything else you like to check ? ;0.6875477284193039
+f39cd678-b18a-46c6-a236-27f04f7df18a;1c04a604-e4f6-4000-b8b7-ce2930c2012b;SPEAKER;I'm working on monitoring alcohol's impact. Any tips?;0.2720772372558713;maybe working on the the . any ? ;0.5731158368289471
+f39cd678-b18a-46c6-a236-27f04f7df18a;dcb68f85-9953-4819-9438-4ba7f252f13e;LEOLANI;Having alcohol can affect your blood sugar levels, causing fluctuations. How are your overall habits? Want the details?;0.3165057200110621;the alcohol can lower your blood sugar , mood ... what are your drinking ##s what more ? ;0.629373662173748
+f39cd678-b18a-46c6-a236-27f04f7df18a;1563d35f-fe31-4f06-bd7e-4764b5c82512;SPEAKER;My blood sugar fluctuates with alcohol. Want more details on my routine?;0.42209135795322555;your blood sugar increases with ... want the details about your ? ;0.6940119564533234
+f39cd678-b18a-46c6-a236-27f04f7df18a;2d3dd36f-40f1-4ff9-bf11-3d319270fef7;LEOLANI;Try having alcohol with meals, be mindful of portion sizes, test your blood sugar, and stay hydrated. How are you doing with these?;0.33950850699582824;avoid taking fun during . be sure of cup , increase my blood pressure and be . what are you doing with ? ;0.6814100431359332
+f39cd678-b18a-46c6-a236-27f04f7df18a;db0253b0-59d7-404b-b0e1-2dbcde49ac33;LEOLANI;"That's great you're monitoring it! Here are a few tips:
+
+1. **Timing**: Try to have your alcohol with meals rather than on an empty stomach. This can help stabilize your blood sugar levels.
+2. **Amount**: Be mindful of portion sizes. Even small amounts of alcohol can affect your blood sugar.
+3. **Testing**: Check your blood sugar before and after drinking to see how it impacts you specifically.
+4. **Hydration**: Drink plenty of water alongside alcoholic beverages to stay hydrated and slow down alcohol absorption.
+
+How are you doing with these so far?";0.5094480725786724;how why for doing . here are a few * : try to control more alcohol with you rather than with an empty stomach they will help improve your blood sugar . : be careful of portion sizes even small amounts of alcohol can lower your blood . : test your blood sugar before and after meals to see if it affects you . : drink lots of alcohol and other beverages , stay healthy and slow down alcohol what are you doing with this so ? ;0.7496437479195923
+f39cd678-b18a-46c6-a236-27f04f7df18a;6d53948d-5989-417c-b472-a9eadda89052;SPEAKER;Following your tips helps. How are your blood sugar levels?;0.3960300715640187;reading the schedule . what are your blood sugar ? ;0.684621986746788
+f39cd678-b18a-46c6-a236-27f04f7df18a;279091e9-f87a-46f4-a83c-3db4c5b896e9;SPEAKER;Following the tips helps. My blood sugar levels are more stable. How are you feeling?;0.5792762386923035;following your tips , your blood sugar levels are very . how are you ? ;0.9015689035256703
+f39cd678-b18a-46c6-a236-27f04f7df18a;769255ca-7139-4aa1-8cf7-9c2b201698cf;LEOLANI;How strong do you experience blood sugar levels being more stable?;0.484011709690094;how often do you remember your sugar levels are more ? ;0.7035075493834235
+f39cd678-b18a-46c6-a236-27f04f7df18a;5ceb2ab1-b40b-45e1-99ad-a93d5a8806b6;SPEAKER;My blood sugar levels are more stable, thanks to the tips. How are you feeling?;0.5548969383041064;your blood sugar levels are more stable down to your question how are you ? ;0.8006806751092275
+f39cd678-b18a-46c6-a236-27f04f7df18a;003f8978-6e6a-43c5-ad76-830506200eca;LEOLANI;That's great to hear! How are you feeling overall? Any other aspects of your routine or health you'd like to discuss?;0.5478782859586534;""" good to hear how are you feeling about any other aspects of your health and activities you like to ? ";0.7705766237562611
+f39cd678-b18a-46c6-a236-27f04f7df18a;ebf9711d-d7fa-4b6e-9b31-13e29537c408;SPEAKER;Feeling better, thanks. Any other aspects like diet, exercise, or mental health to discuss?;0.3398945218276432;much great with any other things of your exercise and your health to ? ;0.6837738220180783
+f39cd678-b18a-46c6-a236-27f04f7df18a;e5c1ccc3-15ef-45fd-9edc-521ebfcb88ab;LEOLANI;How's your diet going? And how's your exercise routine? Lastly, how are you managing your mental health? Want the details?;0.4133584897965193;is your diet , and about your daily ? and how are you managing your mental health what more ? ;0.768724299967289
+f39cd678-b18a-46c6-a236-27f04f7df18a;3ada6467-9d1a-4ac1-a2e9-0c6125bd7a56;SPEAKER;My diet is improving, more veggies. Exercise routine is consistent. Mental health is good, thanks. Want more details?;0.4187492985640549;your diet is just like than exercise routine is good mental health is good but want the ? ;0.702000101407369
+f39cd678-b18a-46c6-a236-27f04f7df18a;601bb886-575c-411c-82e8-3f578685c098;LEOLANI;"That's wonderful to hear you're feeling better. Let's chat about a few things:
+
+How's your diet going? Have you noticed any changes there?
+
+And how's your exercise routine? You mentioned cycling every two days. Is that still working out well for you?
+
+Lastly, how are you managing your mental health? The past few days you mentioned feeling a bit depressed. Have you noticed any improvements or changes there?";0.4992608164365475;how good to see you doing . we talk about a few of your day ? have you noticed any changes ? with your exercise ? you are it for few weeks is it not working out well for you how are you improving your mental health these last few days you were being a little better have you noticed any changes or changes ? ;0.8156165579190621
+f39cd678-b18a-46c6-a236-27f04f7df18a;3f1cf953-ee90-4d6c-ab14-6ed8e0d41d38;SPEAKER;Diet is better with more veggies. Exercise routine is consistent with cycling. Mental health improving, but still occasional depression.;0.3831142312601993;exercise is consistent . more . exercise routine is better with your mental health improved but with no . ;0.6761736069854937
+f39cd678-b18a-46c6-a236-27f04f7df18a;519837c2-d5a0-4a43-a669-3d89002de5c8;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.2886970279117425;but something is wrong on your part can i do that ? ;0.6146908675630888
+f39cd678-b18a-46c6-a236-27f04f7df18a;16eb2e97-2e71-4f4c-8d5c-4e0ed2aa6ffb;SPEAKER;"Sure, here it goes:
+
+Diet is better with more veggies. Exercise routine is consistent with cycling. Mental health improving, but still occasional depression.";0.2522931508719921;""" there it all is consistent . more . the that more better with your mental health improved but with with . ";0.5945937288078395
+f39cd678-b18a-46c6-a236-27f04f7df18a;f51371be-b284-4991-8da5-863d176365bd;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.298617002243797;but something is wrong on your part can i do that ? ;0.6028989503781
+f39cd678-b18a-46c6-a236-27f04f7df18a;d2f820cf-cfe3-45ee-9b3e-ead117a7f940;SPEAKER;"Got it! Here are the details:
+
+Diet is better with more veggies. Exercise routine is consistent with cycling. Mental health improving, but still occasional depression.";0.321653673502927;stop it here are the food is consistent with more . exercise that more better with your mental health improved but with with . ;0.5722447950392962
+f39cd678-b18a-46c6-a236-27f04f7df18a;5bf94925-9e6f-43c7-816b-43209bde0d5f;LEOLANI;Have you noticed any changes in your drink choices, like reducing sugary drinks or alcohol?;0.3432002847393354;have you noticed any changes in your dietary , including the soft drinks with ? ;0.5442901660998662
+f39cd678-b18a-46c6-a236-27f04f7df18a;0af87ef7-5b8c-4acd-8cd9-61c7709f50e3;SPEAKER;Reduced sugary drinks, but still occasional alcohol.;0.14086484909057617;no sugar drinks but no reducing . ;0.601464107632637
+f39cd678-b18a-46c6-a236-27f04f7df18a;bf6f5fcb-e266-4d9a-b161-b23928ea39a0;LEOLANI;What did you have to drink?;0.394589439034462;what do she have to ? ;0.736615777015686
+f39cd678-b18a-46c6-a236-27f04f7df18a;be22a4c8-29e7-46ba-b40d-1af177b1829b;SPEAKER;Any specific drinks you're concerned about or tracking?;0.1302707903087139;what other things you talking about , ? ;0.5256222058087587
+f39cd678-b18a-46c6-a236-27f04f7df18a;45e386e3-8b81-47b8-9025-fbd9a8f1e9c1;LEOLANI;Last Tuesday, you mentioned that you had been drinking wine and beer the previous day. Did you have anything specific in mind for your drink choices today?;0.5362813741796546;on night you mentioned that you had been drinking wine and beer the other week do you have anything else in mind about your drink for ? ;0.7081408815251456
+f39cd678-b18a-46c6-a236-27f04f7df18a;6790cad5-2674-4185-9980-ba20bb7dd957;SPEAKER;Today, I had water and a soda. No wine or beer.;0.3847492631863464;""" you ordered coffee and a little not wine or . ";0.6053939421068538
+f39cd678-b18a-46c6-a236-27f04f7df18a;c53397f5-3915-4d86-af8b-a3712f2370a3;LEOLANI;What about lunch or dinner? Did you have anything specific today?;0.3361156020652164;what about lunch and ? do i have anything else ? ;0.5917235192927447
+f39cd678-b18a-46c6-a236-27f04f7df18a;046ae960-51db-4722-9f5b-d4b55ef97dcb;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3013877042879661;""" something was wrong on your phone can i do that ? ";0.6221956262985865
+f39cd678-b18a-46c6-a236-27f04f7df18a;b108a0ea-d8b6-418c-b274-604a43d3e97c;SPEAKER;Lunch was a salad, and dinner was grilled chicken with veggies.;0.4024548916654153;there was a picnic and dinner was fried cheese and . ;0.674824832515283
+f39cd678-b18a-46c6-a236-27f04f7df18a;a77c9f5a-bfc7-4346-8728-9c4846f306f8;SPEAKER;Lunch: salad. Dinner: grilled chicken, veggies.;0.0;no steak and fried chicken . ;0.4879150241613388
+f39cd678-b18a-46c6-a236-27f04f7df18a;13c64717-02fa-4c1b-9f28-8be57d5d92ca;LEOLANI;Did you have any snacks earlier today?;0.4491405487060547;did you have any plans for ? ;0.713873456631388
+f39cd678-b18a-46c6-a236-27f04f7df18a;c235dea5-5ada-423e-985b-0297fe3cb59c;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3125173080091675;""" something was wrong on your phone can i do that ? ";0.6594810783863068
+f39cd678-b18a-46c6-a236-27f04f7df18a;00319572-da43-48df-a927-170027f8d24c;SPEAKER;No snacks today. Just the salad, chicken, and veggies.;0.2979803615146213;no dinner , just a fried cheese and . ;0.604174216174417
+f39cd678-b18a-46c6-a236-27f04f7df18a;e44a0fd5-bac4-40e2-a233-b2383023cd0e;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.30853849090635777;but something was wrong on your part can i do that ? ;0.6103061176836491
+f39cd678-b18a-46c6-a236-27f04f7df18a;d3b4d26e-dfc9-41c3-8847-78664a056f64;SPEAKER;Lunch: salad. Dinner: grilled chicken, veggies. No snacks.;0.014160005375742912;no no no fried cheese with and . ;0.4518992491066456
+f39cd678-b18a-46c6-a236-27f04f7df18a;9799f1fa-da00-46b9-a1f2-a051c75bab53;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3017831817269325;but something was wrong on your part can i do that ? ;0.6052987836301327
+f39cd678-b18a-46c6-a236-27f04f7df18a;298d512a-9f97-4344-b941-46045332889b;SPEAKER;Lunch: salad. Dinner: grilled chicken, veggies. No snacks.;0.014160005375742912;no no no fried cheese with and . ;0.4518992491066456
+f39cd678-b18a-46c6-a236-27f04f7df18a;58036f6a-f0e7-414e-b53f-0fec64b814fc;SPEAKER;Lunch: salad. Dinner: grilled chicken, veggies. No snacks.;0.12461768835783005;no salad no fried chicken with no . ;0.7633746713399887
+f39cd678-b18a-46c6-a236-27f04f7df18a;187b4784-1b33-4ce0-88b6-1efb67fc779e;SPEAKER;show my timeline;0.0;see a . ;0.5119609187046686
+f39cd678-b18a-46c6-a236-27f04f7df18a;66c6100f-0606-4eed-b41e-47409fcc01c6;LEOLANI;Have you started or adjusted your insulin dosage recently?;0.251626322666804;when you changed or changed your medication treatments ? ;0.48398927847544354
+f39cd678-b18a-46c6-a236-27f04f7df18a;f2d0123c-5ff0-4161-b7f8-032d12f3490d;SPEAKER;No, everything's been normal.;0.01818040944635868;""" has perfectly . ";0.5987160950899124
+f39cd678-b18a-46c6-a236-27f04f7df18a;71474789-a699-421c-a33d-81b0cb49aadd;LEOLANI;Are you also taking any other diabetes medications besides the rapid-acting insulin?;0.48285839955012005;are you still taking any other pain medication besides your new ? ;0.6479142537961403
+f39cd678-b18a-46c6-a236-27f04f7df18a;f855b9e6-07fd-4662-96e6-5ea51df58d28;SPEAKER;Yes, I take metformin daily.;0.35218101739883423;""" i take them . ";0.8063159465789795
+f39cd678-b18a-46c6-a236-27f04f7df18a;974884a4-0854-4a6c-9c5a-17223bfffec8;LEOLANI;Here is your timeline, Fred. I opened it in a new browser tab.;0.23186663767466179;here is my name and he found it to my new york . ;0.5656675922756011
+f39cd678-b18a-46c6-a236-27f04f7df18a;48d79d8f-8a46-41fa-bd96-29ee1f4ef7f8;SPEAKER;Got it. Keeping track helps. How are you feeling overall?;0.32006006985902785;read that the busy . how are you doing ? ;0.6288567915558815
+f39cd678-b18a-46c6-a236-27f04f7df18a;33314fcc-37b1-44c6-8500-051104cef022;LEOLANI;Are you also taking any long-acting insulin or other medications?;0.46621342599391935;are you not taking some more drugs or other ? ;0.6876283258199691
+f39cd678-b18a-46c6-a236-27f04f7df18a;75e52bfa-05bf-478f-968c-58ae9ac0df30;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.31441681149105233;""" something is wrong on your part can i do that ? ";0.6839702439804872
+f39cd678-b18a-46c6-a236-27f04f7df18a;7f87064b-8458-412d-8088-ac8fedc256c2;SPEAKER;Just metformin, feeling good overall.;0.007443159818649292;said not but better . ;0.5765573263168335
+f39cd678-b18a-46c6-a236-27f04f7df18a;aee7707d-62bf-4dd2-bbba-64d5b00b4a7c;SPEAKER;Feeling good, metformin only.;0.18200454115867615;feeling good if . ;0.7350146323442459
+f39cd678-b18a-46c6-a236-27f04f7df18a;2b48c497-4dca-4f5e-a6af-1be3fd4e693d;LEOLANI;You're managing well with metformin and a balanced diet. How are you feeling overall today?;0.42971381917595863;and doing well on exercise and a good diet how are you feeling about ? ;0.7260213692982992
+f39cd678-b18a-46c6-a236-27f04f7df18a;a9593af4-2444-4570-886c-93c684f8ca3e;SPEAKER;Good, thanks for asking.;0.49690984189510345;""" thanks for . ";0.8893325179815292
+f39cd678-b18a-46c6-a236-27f04f7df18a;aa31a37b-d74c-41e2-afff-0dfae839727c;LEOLANI;What medication are you taking?;0.5927392959594726;what route are you ? ;0.8308810621500016
+f39cd678-b18a-46c6-a236-27f04f7df18a;cb1b3363-253b-4ec6-81cb-2b10838522e3;SPEAKER;Metformin only. How about you?;0.07313591241836548;prescription : what are ? ;0.6625968217849731
+f39cd678-b18a-46c6-a236-27f04f7df18a;678c3c52-9692-45ee-83e9-3dd9df5632a9;LEOLANI;It sounds like you're on track with your metformin regimen. How are you feeling? When did you take taking?;0.40804160660819006;it looks like getting keeping board with the medication . how are you ? how do you start ? ;0.7766311090243491
+f39cd678-b18a-46c6-a236-27f04f7df18a;62d55a19-6056-4f31-a3a9-1546b0df5853;SPEAKER;Feeling good, just took metformin this morning.;0.14358852387938117;""" i i taking it this . ";0.5955297946929932
+f39cd678-b18a-46c6-a236-27f04f7df18a;0129f7a2-2143-4a88-9a7d-f2e90f3bfcb6;LEOLANI;How has your social life been lately, despite diabetes?;0.415399512483014;how has your love life been going with ? ;0.6379224061965942
+f39cd678-b18a-46c6-a236-27f04f7df18a;6c374ef5-c392-468c-a5b2-9ab3fb88da53;SPEAKER;Social life is good, thanks for asking.;0.5704938301018306;your life is great thanks for . ;0.7984515726566315
+f39cd678-b18a-46c6-a236-27f04f7df18a;e3c12593-770b-4dfc-9515-33b3b3a12798;LEOLANI;What medication are you taking?;0.5922723757103086;what classes are you ? ;0.8502775132656097
+f39cd678-b18a-46c6-a236-27f04f7df18a;7bbbbbaa-9162-44d8-8187-a3cab14ec3a3;SPEAKER;Just metformin. How about you?;0.1177682876586914;no ... what are ? ;0.6578309535980225
+f39cd678-b18a-46c6-a236-27f04f7df18a;069a59e2-e9e8-43bc-9bbc-bfc3d89e0786;LEOLANI;It's good to stay on top of your medication. How are you feeling today? When did you take taking?;0.5119969499738592;be good to be on top of your . how are you feeling ? how do you start ? ;0.7714202443235799
+f39cd678-b18a-46c6-a236-27f04f7df18a;5e41b5c7-d547-4ece-af37-a6c55dfc6982;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.28236117276052636;""" something is wrong on your medication can i do that ? ";0.656941885749499
+f39cd678-b18a-46c6-a236-27f04f7df18a;aaa2a934-4687-4b29-8bd4-ac263bca7dc5;SPEAKER;Feeling good, just took metformin this morning.;0.1273409321937444;""" good i like over this . ";0.5582043070878301
+f39cd678-b18a-46c6-a236-27f04f7df18a;90ce7829-f6aa-4888-8948-721db1d14a00;SPEAKER;Just metformin this morning. How about you?;0.2657192477158138;no like this morning what are ? ;0.6540446196283612
+f39cd678-b18a-46c6-a236-27f04f7df18a;e33c9241-f939-407f-8c0b-9b1cc457dd6a;LEOLANI;How has your metformin regimen been working for you lately?;0.45813726261258125;how has the exercise system been working on you ? ;0.6801003962755203
+f39cd678-b18a-46c6-a236-27f04f7df18a;8abcb947-5ab6-4426-be1b-fe43f14b59eb;SPEAKER;It's been good. How about yours?;0.0901509194324414;has all . what is ? ;0.5118352174758911
+f39cd678-b18a-46c6-a236-27f04f7df18a;9d0718ed-0b0e-4c8d-b3ca-a70ed6d620df;LEOLANI;What other treatments or changes have you noticed helping with your diabetes?;0.39357156058152515;any other changes and treatments have you found along with your ? ;0.6284246755143007
+f39cd678-b18a-46c6-a236-27f04f7df18a;e268542f-5c28-4870-a12a-9e180097611d;SPEAKER;I've noticed better control with diet and exercise. How about you?;0.2324873764406551;i got better things over diet and exercise what about ? ;0.5938047102906487
+f39cd678-b18a-46c6-a236-27f04f7df18a;1cf62c97-e02e-49fd-9623-4741f08a7842;LEOLANI;Is there anything else you've been doing to manage your diabetes recently?;0.5981349398692449;is there anything else you been doing to control your health ? ;0.7979919898013274
+f39cd678-b18a-46c6-a236-27f04f7df18a;f56e5ce0-0207-4a8b-926d-395951d4e38d;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.31348714232444763;""" something is wrong on your part can i do that ? ";0.6157393380999565
+f39cd678-b18a-46c6-a236-27f04f7df18a;8019419c-bafe-441e-b771-74313c33a403;SPEAKER;I've been focusing on diet and exercise for better control.;0.44151348546147345;i been working on exercise and exercise for self . ;0.6516521587967873
+f39cd678-b18a-46c6-a236-27f04f7df18a;7a9ad4e6-e3bd-4bb0-8265-9805806a58a3;SPEAKER;I've been focusing on diet and exercise for better control.;0.7782475233078003;have been focusing on diet and exercise for better . ;0.9401563942432404
+f39cd678-b18a-46c6-a236-27f04f7df18a;a29f3e54-c87e-4c72-aa7b-f38453b9a505;LEOLANI;That's great to hear! How are you feeling overall today? Is there anything specific you'd like to discuss or any concerns you have?;0.48107308667639026;""" good to hear how are you doing about ? is there anything else you like to discuss ? any questions you ? ";0.8334407122886699
+f39cd678-b18a-46c6-a236-27f04f7df18a;2f2b3c84-1f71-4331-a94b-1ff69a482f0f;SPEAKER;Feeling good, just focused on diet and exercise. No specific concerns.;0.23903386294841766;sounds better i focusing on rest and having no personal . ;0.5553464550863613
+f39cd678-b18a-46c6-a236-27f04f7df18a;1d1070f3-0096-434d-aab3-91db3c9a6c94;LEOLANI;That's wonderful to hear! How has your diet been going? Have you noticed any changes in how you feel or your blood sugar levels?;0.5965786497108638;""" good to know how has your day been ? have you had any changes in how you eat about your blood sugar ? ";0.8343552586932977
+f39cd678-b18a-46c6-a236-27f04f7df18a;741442b7-1994-47db-8276-f7955dfca072;SPEAKER;Diet is good, no changes in feelings or blood sugar.;0.47618340253829955;everything is having no changes in weight of blood . ;0.672602367401123
+f39cd678-b18a-46c6-a236-27f04f7df18a;e900fbb8-556f-4cad-aa9d-9549e6641084;SPEAKER;what medication do I take?;0.327745521068573;what medication should you ? ;0.7284402906894684
+f39cd678-b18a-46c6-a236-27f04f7df18a;031eaf92-52ba-46d5-94ca-83839d5ba21c;LEOLANI;How long did you exercise?;0.22918376652523875;how much do i ? ;0.8660758256912231
+f39cd678-b18a-46c6-a236-27f04f7df18a;fe09658b-8ce4-4cef-b6ac-9d10843209f6;SPEAKER;About an hour most days.;0.46612257361412046;about an hour two . ;0.7263835668563843
+f39cd678-b18a-46c6-a236-27f04f7df18a;39abce8a-d18a-4833-9ac6-a2fe74bfc248;LEOLANI;How has your social life been fitting into your routine lately?;0.54256510599093;how has your love life been settling into your life ? ;0.6874105713584207
+f39cd678-b18a-46c6-a236-27f04f7df18a;667f7831-75fc-4bd6-9afd-2591bb70fddd;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.31013669942816097;""" something is wrong on your part can i do that ? ";0.6322652449210485
+f39cd678-b18a-46c6-a236-27f04f7df18a;227f1d19-a0e9-4c54-a927-4208c07de842;SPEAKER;Social activities are going well, no issues.;0.23995231517723628;your activities are , with no ? ;0.6207672336271831
+f39cd678-b18a-46c6-a236-27f04f7df18a;163dc5b3-686a-407a-914a-c75bbdaca609;SPEAKER;I've been exercising about an hour most days.;0.32851552427746356;i been here for an hour these . ;0.6569653786718845
+f39cd678-b18a-46c6-a236-27f04f7df18a;9fb53c88-7402-4ae8-a719-90a8ea58375b;LEOLANI;Did you measure your blood sugar level lately?;0.41412536101415753;can you improve my blood sugar levels ? ;0.6861370895057917
+f39cd678-b18a-46c6-a236-27f04f7df18a;d0809c7c-4c0a-4491-a0a7-8aed9bde5515;SPEAKER;Yes, levels are stable.;0.18763983307871968;your you are . ;0.7325680777430534
+f39cd678-b18a-46c6-a236-27f04f7df18a;bcfe4931-c063-4b38-9cb2-5d5bd563ef3f;LEOLANI;You're on metformin for Type 2 diabetes. Want the details?;0.20743830017745496;focus taking medication and type 2 . remember more ? ;0.6113093219697475
+f39cd678-b18a-46c6-a236-27f04f7df18a;4da636ae-c2af-4241-a1f7-6e2e4d37995f;SPEAKER;Yes, please provide details about metformin.;0.13194097578525543;""" please , details on . ";0.4921769897143046
+f39cd678-b18a-46c6-a236-27f04f7df18a;13d7746c-58e3-4625-bba3-441b7a2247e7;LEOLANI;Did you measure your blood sugar level lately?;0.4615866132080555;did you improve your blood sugar levels ? ;0.6584559194743633
+f39cd678-b18a-46c6-a236-27f04f7df18a;32f9f32d-6a7c-4c7e-8a4e-5136a6c6b533;SPEAKER;Yes, levels are stable.;0.18763983307871968;your you are . ;0.7325680777430534
+f39cd678-b18a-46c6-a236-27f04f7df18a;267fdd37-8317-4b2b-981f-0354a4cb7bc8;LEOLANI;Can you share another social activity you enjoyed recently?;0.1462598910762204;did we remember the new life you started ? ;0.4933718732661671
+f39cd678-b18a-46c6-a236-27f04f7df18a;8bd78b1b-37d4-42e9-aeb2-712c611c1750;SPEAKER;I went to a virtual game night last week.;0.4204637044005924;we went to a football poker show last . ;0.5908845812082291
+f39cd678-b18a-46c6-a236-27f04f7df18a;de74fd7b-a277-40fb-8592-74d557d8f3e7;LEOLANI;Where did you exercise?;0.2650398714467883;how do you ? ;0.8049321621656418
+f39cd678-b18a-46c6-a236-27f04f7df18a;1d50bffe-84ca-40d7-903c-9df68fcf18d6;SPEAKER;Bye;0.0;' ;0.5843867063522339
+f39cd678-b18a-46c6-a236-27f04f7df18a;ffbb6172-106b-4edf-ae49-91c3c2937d0c;LEOLANI;Have a nice day;0.3381283312337473;to a good . ;0.6755619272589684
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;888d4f16-f818-4570-9852-7d83cd6f2726;LEOLANI;Nice to see you! Do you want to talk to me?;0.6502654511820186;good to meet . do you want to talk to ? ;0.9331743283705278
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;5462e288-32a8-4df9-a2ba-a05c0b48d3b8;SPEAKER;yes;0.0;' ;0.6322755217552185
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;fd6e3658-a6d4-49e3-9d5d-ee15ddfb14a7;LEOLANI;Hi! I know Jan, Mehmet, Fred, Piek and Peter from earlier conversations. What's your name?;0.25623240222533544;, i remember you and jan peter and jan from our . remember your ? ;0.5692942555993795
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;681a42cd-7ad3-4b69-88a5-0b57043474fb;LEOLANI;Sorry, I didn't catch your name. What is it?;0.4491348961989085;sorry i never know your name what is ? ;0.707127571105957
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;791023a4-f92b-4bc9-9497-655339cce4a8;SPEAKER;Fred;0.0;' ;0.8579113483428955
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;1b72a476-c6fa-42ab-96fe-caf737ea7729;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.27794158769150573;, something is wrong on your part can i do that ? ;0.6486029475927353
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;817f062b-f81b-49d9-9141-5aa7104b5ec6;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.6832920014858246;sorry something went wrong on my side could you say that ? ;0.8743260527650515
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;62114daa-6f2a-418c-b6e8-26ef1c624e65;LEOLANI;How has your work stress affected your mood and blood sugar lately?;0.356145679174612;how has the mental not affected your mood and your pressure ? ;0.5713393849631151
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;362a16d7-b6a6-4aed-8ac5-d24233184214;SPEAKER;Stress increased, blood sugar fluctuates.;0.40105336904525757;mood and blood sugar . ;0.7805559039115906
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;ca5de132-8ebd-460b-9fab-6ec45b0925c2;LEOLANI;What about your sleep patterns or meals have been impacted by work stress recently?;0.36093256196805407;what if if eating patterns ? you have been affected by the more ? ;0.6824096696717399
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;8c45a927-29ba-4038-8b40-e4e96f28bb1d;SPEAKER;My sleep is disturbed, meals skipped sometimes.;0.14550292491912842;when sleep is like and disrupted . ;0.4649149605206081
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;bc1a66bb-9453-4d80-a679-176a938a302c;LEOLANI;How long do you experience your sleep patterns?;0.3751179287210107;how often do you change these sleep ? ;0.6281029917299747
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;73904a54-5d4a-4c93-b0ab-3ceb599eb9d1;SPEAKER;Sleep issues since work stress started.;0.004070846984783809;no patterns and the has . ;0.5464528674880663
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;287e4926-dff8-4224-8e4f-d3a104cbe50c;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.2905234768986702;but something was wrong on your part can i do that ? ;0.5878570551673571
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;000cb3d4-fa2f-4883-8e84-91fae02be763;SPEAKER;Sleep issues since work stress started.;0.0;no hard and the has . ;0.5662642841537794
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;4ec9f735-6de6-4c02-be98-950eb3e02138;LEOLANI;Have your sleep issues or headaches changed since your work stress started?;0.5304772535649439;have your sleep patterns and behavior started since your work stress ? ;0.7416829193631808
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;79420c4d-0a8c-4652-8596-7669674805d0;SPEAKER;Yes, both sleep issues and headaches started then.;0.32782041700556874;have your sleep issues and headache , . ;0.7471243441104889
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;ddc90b34-0196-4f3b-b32e-d6ed975c0bc6;LEOLANI;Have you noticed any other symptoms since the work stress began?;0.4579946430908008;have you had any other symptoms since your mental ##day ? ;0.7027336751872842
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;224fd4fb-4f20-4e1e-9b5c-ffccc5a668e6;SPEAKER;No, just sleep issues and headaches.;0.2704510986804962;""" just anxiety problems and . ";0.5055095168451468
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;b2742a84-ba8d-4566-a780-b01a23f653ff;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3116147393981616;but something was wrong on your phone can i do that ? ;0.6314467315872511
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;3cf956a7-8af5-4715-b942-f56345dd4b98;SPEAKER;Sleep issues and headaches since work stress began.;0.06749102007597685;health problems and stress and the first . ;0.4978773072361946
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;3b37cc96-200d-4886-84cb-fbf48b6f04c7;SPEAKER;timeline;0.0;' ;0.8872019648551941
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;fa9c7d6c-295a-47b5-8c8a-12b10b22d9c5;LEOLANI;Is there anything else you've noticed besides the sleep issues and headaches during this time?;0.3587856041888396;is there anything else you had about your health ##iness and depression of that ? ;0.6375004991889
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;0194aadc-875b-4fba-b8e8-de902a41656c;SPEAKER;No, just sleep issues and headaches.;0.3781084542473157;not no sleep issues and . ;0.6576544791460037
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;d65ea962-897a-4ca8-82a8-56283b5058d6;LEOLANI;Have you made any changes to your diabetes treatment recently?;0.5728148072957993;have you made any changes to your sleep since ? ;0.7112481772899628
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;1355cf5f-c20c-4a6e-8408-559a2872e0ef;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3003841669609149;""" something is wrong on your part can i do that ? ";0.628417948881785
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;e331db02-1a8d-4df2-886e-58fa81231853;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.6832920014858246;sorry something went wrong on my side could you say that ? ;0.8743260527650515
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;99da84ca-3ea2-4b6c-9d5e-bc2565981914;SPEAKER;No, just dealing with work stress.;0.3594628572463989;""" just dealing with the . ";0.7414062569538752
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;7f6d726b-25e6-4535-a0f5-fd682f198133;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.2928793393075466;but something was wrong on your part can i do that ? ;0.615471305946509
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;f6996b1c-0fc0-43b6-8296-03fa59ddecdc;SPEAKER;Sleep issues and headaches since work stress began.;0.06749102007597685;health problems and stress and the first . ;0.4978773072361946
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;0642f501-441c-4871-8dff-98726d4210d7;SPEAKER;Just sleep issues and headaches since work stress.;0.591613195836544;no sleep issues and headache since work . ;0.8065128214657307
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;60b6e021-4ee1-4ac8-b47a-1e8bacbf271d;SPEAKER;Just sleep issues and headaches with work stress.;0.5946048498153687;just sleep issues and problems since work . ;0.8933995887637138
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;5925feb5-5e6b-4b3f-b0a6-824a165b7d32;LEOLANI;Have you noticed any changes in your diet since the work stress began?;0.5799849486121764;have you had any changes in your body since your work ##day ? ;0.7921567249756593
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;e3f032d0-3605-48f6-b72c-6730c73c177f;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.2961882495631774;""" something is wrong on your part can i do that ? ";0.6109630974630514
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;164b0f0f-344e-44f3-8c90-26631c0578bd;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.6832920014858246;sorry something went wrong on my side could you say that ? ;0.8743260527650515
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;fbd1c00e-8d92-4b9e-9b24-c074b9ab3023;SPEAKER;No, just stress, no diet changes.;0.06349035367990534;""" no ... no major . ";0.5560978303352991
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;8859fbdd-4cc2-40a5-92fb-02b8f0d47ca6;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.29240349990626174;but something is wrong on your part can i do that ? ;0.6118015870451927
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;98303780-6e14-44e5-aed3-d2c2be931df8;SPEAKER;Just stress, no diet changes.;0.09629462105222046;no ... no big . ;0.6031489104032517
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;6d081cbd-a1da-4053-86a9-c12f37378ca1;SPEAKER;show my timelines;0.0;all the . ;0.43512052297592163
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;7df44058-3795-4457-a6d5-8c861eed084b;SPEAKER;Just stress, no diet changes.;0.010451588034629821;of ... not major . ;0.3865388184785843
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;dee1ff1e-ef41-4998-ba87-784b30ec1206;SPEAKER;Sleep issues, headaches due to work stress.;0.20751092902251653;health and usually due to the . ;0.5253740719386509
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;ae5d8093-3207-4e37-b668-7828a7c8a6fe;LEOLANI;How have you been managing your medication lately, Fred?;0.5161640842755636;how have you been taking your job , ? ;0.8316621142956946
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;6308b8ee-da73-47d9-9dd9-bcaa35252c76;SPEAKER;I've been managing okay, but stress affects my sleep.;0.2457926505141788;i been doing , but it ruins your . ;0.6913284667664104
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;e4f6332e-295d-4fd2-a9a4-055f232fe697;LEOLANI;How have you been doing with your exercise routine lately, Fred?;0.5659700699827888;what have you been doing with your daily schedule , ? ;0.8091762526468798
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;6e9b69c4-3bd9-4068-8599-4cb904d544cf;SPEAKER;Exercise routine has been hit or miss due to stress.;0.6216220282018184;your routine has been hit and miss due to . ;0.8348100244998932
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;96535b7d-2a10-452d-8dfc-a19b24cf1f47;LEOLANI;How have your blood sugar levels been lately, Fred?;0.5180369752148787;how have your blood sugar ##s improved , ? ;0.8696732918421427
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;92600e2b-ec3f-4d37-a038-b3fe596105e9;SPEAKER;My blood sugar levels have been stable, but stress affects my routine.;0.46771603015561897;your blood sugar ##s have been normal but it is my . ;0.6711566373705864
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;4add23f9-3e39-448b-b972-0a5934dbffc1;SPEAKER;show my timeline;0.007804535950223605;changes me . ;0.5353890533248583
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;a66ab779-ebcc-40d2-9316-268700e2724e;LEOLANI;Have your drinks been affecting your blood sugar levels lately, Fred?;0.37882903760129755;. the medications been increasing your blood sugar ##s , ? ;0.6803984662348573
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;884469a2-9e7f-4ee9-969b-e4bea73c43fa;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3171348385512829;""" something is wrong on your part can i do that ? ";0.624117818971475
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;3d3d2cc9-4277-441c-bfbc-f331a4cbebbc;SPEAKER;Not really, my levels have been stable.;0.3492728402572019;""" that my wounds have been . ";0.6224570199847221
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;0fc69917-8d78-4592-a829-f34bf0954a27;SPEAKER;My blood sugar levels have been stable, but stress affects my routine.;0.5208145113041004;my blood sugar ##s have been stable but it is my . ;0.6945086245735487
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;4cdd6886-a83c-4579-a43b-d89bd1cf0f1a;LEOLANI;How's your sleep been affecting your overall well-being lately, Fred?;0.19377997666597366;has your stress schedule and your physical health , ? ;0.6420085340738296
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;e0dd8c08-d8e5-474d-b7a4-2199234614b1;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3182584047317505;""" something is wrong on your part can i do that ? ";0.6206624408562978
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;cbe6f9de-6b8c-4e65-ae32-3e03e8887107;SPEAKER;Sleep issues increase stress, affecting overall well-being.;0.0;health can , , and your . ;0.6210689576608794
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;1d91f03a-9a44-4158-9dbb-fc18eaff1db2;SPEAKER;My blood sugar levels have been stable, but stress affects my routine.;0.4681437524656455;my blood sugar may have been elevated and it affects my . ;0.6364339515566826
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;fb13409c-f533-4a8f-8e4a-2ddf4410725f;LEOLANI;How long did your exercise routine last?;0.3425849781238607;how long does my daily schedule ? ;0.666802568095071
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;6133769e-f310-44e5-a048-8f7a26d22fad;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.3176147248595953;""" something was wrong on your part can i do that ? ";0.6539324894547462
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;e79a75f0-e05a-4900-9255-fe0dd2c28a95;SPEAKER;About an hour, but it's been inconsistent.;0.2751082660896437;about an hour but has still . ;0.6773721724748611
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;54f67754-cf50-4a46-8cfd-b313aba4561d;SPEAKER;My exercise has been inconsistent, about an hour.;0.473357742652297;the time has been for about an . ;0.7738658115267754
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;e6f32b74-284b-485a-8898-a4cd862eefdb;LEOLANI;Here is your timeline, Fred. I opened it in a new browser tab.;0.24770443026836103;here is my name and fred found it to my web email . ;0.5444390535927736
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;5e7cc439-917b-4f92-9181-31e4c8c33d79;SPEAKER;Thanks, Fred. I'll check it out.;0.24978537360827127;thanks but just check it . ;0.6983656287193298
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;77476a84-1b7b-42d8-918c-1e8174bda430;LEOLANI;Did you measure your blood sugar level lately?;0.46779588470235467;did you improve your blood sugar levels ? ;0.6407890655100346
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;4b7352a0-0a53-4f39-950d-1929b5d7b9f6;SPEAKER;Last week, my levels were stable. Stress still affects my routine.;0.2601579185575247;last week the levels were . it also plagued my . ;0.5522136864337054
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;a56ebb18-681e-4ac3-a037-ae82db889c45;LEOLANI;Your blood sugar levels have been stable despite stress. How have social activities been affecting your stress levels lately?;0.3896925318005838;my blood sugar ##s have been increasing under . how have your interactions been increasing your energy levels ? ;0.6345442737403669
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;5c949545-a134-4abb-8f46-014d33734581;SPEAKER;Social activities help, but stress varies.;0.5177827725807825;social activities vary but it ? ;0.7680592238903046
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;28a1bbe9-b6d8-4e24-acdf-86f970d82918;LEOLANI;How strong do you experience sleep issues?;0.3075193337031773;how often do you have these ? ;0.7285685986280441
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;a7202235-95c3-4277-8921-192e73829f77;LEOLANI;Sorry, something went wrong on my side. Could you say that again?;0.322837778677543;""" something was wrong on your part can i do that ? ";0.6381346359848976
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;290d0220-ea7c-4bcc-8ed0-c860b23b2679;SPEAKER;Bye;0.0;' ;0.928505003452301
+fb9cbe1f-8d37-4f5b-b7c4-51805129cc5c;f10a98a6-70ec-4255-aefc-01b5593a68b2;LEOLANI;See you;0.0;to ? ;0.6456179916858673

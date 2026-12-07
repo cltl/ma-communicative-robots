@@ -12,3 +12,4 @@ rdflib
 networkx
 scipy
 ipywidgets
+pandas

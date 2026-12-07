@@ -1,0 +1,101 @@
+import logging
+import re
+from collections import defaultdict, deque
+from typing import Optional
+
+from cltl.combot.event.emissor import TextSignalEvent
+from cltl.combot.infra.config import ConfigurationManager
+from cltl.combot.infra.event import Event, EventBus
+from cltl.combot.infra.event.util import extract_scenario_id
+from cltl.combot.infra.resource import ResourceManager
+from cltl.combot.infra.time_util import timestamp_now
+from cltl.combot.infra.topic_worker import TopicWorker
+from emissor.representation.scenario import TextSignal
+
+from cltl.demo_tenant.api import DayInterviewer
+from cltl.demo_tenant.describe_objects import describe_objects, extract_objects
+
+logger = logging.getLogger(__name__)
+
+NR_OF_HISTORY_TURNS = 12
+# Utterances that are answered with the latest object description without
+# asking the LLM; compared after lowercasing and removing punctuation. Any
+# other phrasing is classified by the LLM, see _is_look_request.
+LOOK = {"what do you see", "what did you see", "what is there", "what's there",
+        "what can you see", "describe what you see"}
+NOTHING_SEEN = "I don't see anything at the moment."
+_PUNCTUATION = re.compile(r"[^\w\s]")
+
+class DayInterviewerService:
+    """
+    Answers user utterances with an LLM. Objects recognised by the object
+    recognition service are kept per scenario and given to the LLM as what
+    the agent currently sees.
+    """
+    @classmethod
+    def from_config(cls, interviewer: DayInterviewer, event_bus: EventBus, resource_manager: ResourceManager,
+                    config_manager: ConfigurationManager):
+        config = config_manager.get_config("cltl.interviewer")
+        topic_object = config.get("topic_object") if "topic_object" in config else None
+        input_topic = config.get("topic_in")
+        output_topic = config.get("topic_out")
+        return cls(input_topic, output_topic, topic_object,
+                   interviewer, event_bus, resource_manager)
+
+    def __init__(self, input_topic: str, output_topic: str, object_topic: Optional[str], interviewer: DayInterviewer,
+                 event_bus: EventBus, resource_manager: ResourceManager):
+        self._interviewer = interviewer
+        self._event_bus = event_bus
+        self._resource_manager = resource_manager
+        self._input_topic = input_topic
+        self._output_topic = output_topic
+        self._object_topic = object_topic
+        self._history = defaultdict(lambda: deque(maxlen=NR_OF_HISTORY_TURNS))
+        self._observations = {}
+        self._last_description = {}
+        self._topic_worker = None
+
+    def start(self, timeout=30):
+        topics = [self._input_topic] + ([self._object_topic] if self._object_topic else [])
+        self._topic_worker = TopicWorker(topics, self._event_bus, provides=[self._output_topic],
+                                         resource_manager=self._resource_manager, processor=self._process,
+                                         buffer_size=64, name=self.__class__.__name__)
+        self._topic_worker.start().wait()
+
+    def stop(self):
+        if not self._topic_worker:
+            return
+
+        self._topic_worker.stop()
+        self._topic_worker.await_stop()
+        self._topic_worker = None
+
+    def _process(self, event: Event):
+        if self._object_topic and event.metadata.topic == self._object_topic:
+            self._process_object(event)
+        elif event.metadata.topic == self._input_topic:
+            self._process_text(event)
+        else:
+            logger.warning("Ignoring event on unexpected topic %s", event.metadata.topic)
+
+    def _process_text(self, event: Event[TextSignalEvent]):
+        text = event.payload.signal.text
+        if not text or not text.strip():
+            return
+
+        scenario_id = extract_scenario_id(event)
+        response = self._interviewer.respond(text)
+
+        if not response:
+            return
+
+        self._event_bus.publish(self._output_topic,
+                                Event.for_scenario_payload(scenario_id, self._create_payload(response, scenario_id),
+                                                           source=event))
+
+    def _create_payload(self, response, scenario_id):
+        signal = TextSignal.for_scenario(scenario_id, timestamp_now(), timestamp_now(), None, response)
+        # for_agent, not for_speaker: annotates the signal as coming from the
+        # agent, which is what puts the reply on the agent's side of the chat.
+        return TextSignalEvent.for_agent(signal)
+
