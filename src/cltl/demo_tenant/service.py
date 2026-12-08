@@ -1,7 +1,7 @@
 import logging
 import re
 from collections import defaultdict, deque
-from typing import Optional
+from typing import List, Optional, Tuple
 
 from cltl.combot.event.emissor import TextSignalEvent
 from cltl.combot.infra.config import ConfigurationManager
@@ -17,6 +17,15 @@ from cltl.demo_tenant.describe_objects import describe_objects, extract_objects
 
 logger = logging.getLogger(__name__)
 
+# Annotation types set by the object recognition services, i.e.
+# class_type(<package>.api.Object) of cltl-custom-object-recognition and
+# cltl-custom-vlm-object-recognition. Kept as strings because those packages
+# are not dependencies of this module.
+OBJECT_TYPES = ("python-type:cltl.object_recognition.api.Object",
+                "python-type:cltl.vlm_object_recognition.api.Object")
+# Object.type of whole-image results, see cltl.object_recognition.api.
+SCENE_TYPE = "scene"
+SCENE_DESCRIPTION_TYPE = "scene_description"
 NR_OF_HISTORY_TURNS = 12
 # Utterances that are answered with the latest object description without
 # asking the LLM; compared after lowercasing and removing punctuation. Any
@@ -25,6 +34,13 @@ LOOK = {"what do you see", "what did you see", "what is there", "what's there",
         "what can you see", "describe what you see"}
 NOTHING_SEEN = "I don't see anything at the moment."
 _PUNCTUATION = re.compile(r"[^\w\s]")
+def _get(obj, name):
+    """Attribute or key access: payloads from the kombu bus may arrive as dicts."""
+    if obj is None:
+        return None
+    if isinstance(obj, dict):
+        return obj.get(name)
+    return getattr(obj, name, None)
 
 class DayInterviewerService:
     """
@@ -92,6 +108,34 @@ class DayInterviewerService:
         self._event_bus.publish(self._output_topic,
                                 Event.for_scenario_payload(scenario_id, self._create_payload(response, scenario_id),
                                                            source=event))
+
+    def _process_object(self, event: Event):
+        scenario_id = extract_scenario_id(event)
+        objects = extract_objects(event)
+        self._observations[scenario_id] = list(dict.fromkeys(label for _, label in objects))
+        description = describe_objects(objects)
+        self._last_description[scenario_id] = description
+        self._event_bus.publish(self._output_topic,
+                                Event.for_scenario_payload(scenario_id, self._create_payload(description, scenario_id),
+                                                           source=event))
+        logger.info("Observations for scenario %s: %s", scenario_id, self._observations[scenario_id])
+
+
+    def extract_objects(event: Event) -> List[Tuple[str, str]]:
+        """The (type, label) of every recognised object in an ObjectRecognitionEvent.
+
+        The type is Object.type: the detection model for detected objects, or
+        SCENE_TYPE / SCENE_DESCRIPTION_TYPE for whole-image results.
+        """
+        objects = []
+        for mention in _get(event.payload, "mentions") or []:
+            for annotation in _get(mention, "annotations") or []:
+                value = _get(annotation, "value")
+                label = _get(value, "label")
+                if _get(annotation, "type") in OBJECT_TYPES and label:
+                    objects.append((_get(value, "type"), label))
+
+        return objects
 
     def _create_payload(self, response, scenario_id):
         signal = TextSignal.for_scenario(scenario_id, timestamp_now(), timestamp_now(), None, response)
