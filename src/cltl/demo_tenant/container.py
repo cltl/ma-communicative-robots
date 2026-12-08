@@ -11,16 +11,14 @@ logger = logging.getLogger(__name__)
 
 
 class DayInterviewerContainer(InfraContainer):
-    @property
-    @singleton
-    def interviewer(self) -> DayInterviewer:
-        logger.info("Starting theh interviewer")
+    def create_interviewer(self) -> DayInterviewer:
+        """A new interviewer; the service makes one for every scenario (session)."""
         return DayInterviewerImpl.from_config(self.config_manager)
 
     @property
     @singleton
     def interview_service(self) -> DayInterviewerService:
-        return DayInterviewerService.from_config(self.interviewer, self.event_bus, self.resource_manager, self.config_manager)
+        return DayInterviewerService.from_config(self.create_interviewer, self.event_bus, self.resource_manager, self.config_manager)
 
     def start(self):
         logger.info("Start Interviewer")

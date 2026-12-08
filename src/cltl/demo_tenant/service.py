@@ -1,7 +1,7 @@
 import logging
 import re
 from collections import defaultdict, deque
-from typing import List, Optional, Tuple
+from typing import Callable, Dict, List, Optional, Tuple
 
 from cltl.combot.event.emissor import TextSignalEvent
 from cltl.combot.infra.config import ConfigurationManager
@@ -46,21 +46,27 @@ class DayInterviewerService:
     """
     Answers user utterances with an LLM. Objects recognised by the object
     recognition service are kept per scenario and given to the LLM as what
-    the agent currently sees.
+    the agent currently sees. Every scenario (session) gets its own
+    interviewer, made with the given factory at its first utterance, which is
+    answered with the greeting of the interviewer.
     """
     @classmethod
-    def from_config(cls, interviewer: DayInterviewer, event_bus: EventBus, resource_manager: ResourceManager,
+    def from_config(cls, interviewer_factory: Callable[[], DayInterviewer], event_bus: EventBus, resource_manager: ResourceManager,
                     config_manager: ConfigurationManager):
         config = config_manager.get_config("cltl.interviewer")
         topic_object = config.get("topic_object") if "topic_object" in config else None
         input_topic = config.get("topic_in")
         output_topic = config.get("topic_out")
         return cls(input_topic, output_topic, topic_object,
-                   interviewer, event_bus, resource_manager)
+                   interviewer_factory, event_bus, resource_manager)
 
-    def __init__(self, input_topic: str, output_topic: str, object_topic: Optional[str], interviewer: DayInterviewer,
+    def __init__(self, input_topic: str, output_topic: str, object_topic: Optional[str],
+                 interviewer_factory: Callable[[], DayInterviewer],
                  event_bus: EventBus, resource_manager: ResourceManager):
-        self._interviewer = interviewer
+        self._interviewer_factory = interviewer_factory
+        self._interviewers: Dict[str, DayInterviewer] = {}
+        # the scenarios in which the agent already said that the interview is finished
+        self._closed = set()
         self._event_bus = event_bus
         self._resource_manager = resource_manager
         self._input_topic = input_topic
@@ -100,7 +106,23 @@ class DayInterviewerService:
             return
 
         scenario_id = extract_scenario_id(event)
-        response = self._interviewer.respond(text)
+        if scenario_id not in self._interviewers:
+            # the first utterance of a session (e.g. "yes", agreeing to talk) is not an answer to a question yet:
+            # the interviewer opens with its greeting, which asks for the name of the user
+            logger.info("New interviewer for scenario %s", scenario_id)
+            interviewer = self._interviewer_factory()
+            self._interviewers[scenario_id] = interviewer
+            response = interviewer.start()
+        else:
+            interviewer = self._interviewers[scenario_id]
+            if not getattr(interviewer, "done", False):
+                response = interviewer.respond(text)
+            elif scenario_id not in self._closed:
+                # the interview was closed with a stop word: say so once, then stay silent for this session
+                self._closed.add(scenario_id)
+                response = "The interview is finished. Start a new session to tell me about another day."
+            else:
+                response = None
 
         if not response:
             return
